@@ -1,0 +1,3767 @@
+{
+  "schema_version": 3,
+  "processed_utc": "2026-11-17T14:14:40.189246+00:00",
+  "source": {
+    "repository": "zqzqhesam11-blip/KafiaNet-Movie-Posters",
+    "branch": "main",
+    "folder": "Breathless (À Bout de Souffle) (1960)",
+    "image_path": "جاهز/Breathless (À Bout de Souffle) (1960)/كافية نت - السنينة - امام مستشفى الكمالي - (امام جامعة الناصر).jpg",
+    "image_url": "https://raw.githubusercontent.com/zqzqhesam11-blip/KafiaNet-Movie-Posters/main/%D8%AC%D8%A7%D9%87%D8%B2/Breathless%20%28%C3%80%20Bout%20de%20Souffle%29%20%281960%29/%D9%83%D8%A7%D9%81%D9%8A%D8%A9%20%D9%86%D8%AA%20-%20%D8%A7%D9%84%D8%B3%D9%86%D9%8A%D9%86%D8%A9%20-%20%D8%A7%D9%85%D8%A7%D9%85%20%D9%85%D8%B3%D8%AA%D8%B4%D9%81%D9%89%20%D8%A7%D9%84%D9%83%D9%85%D8%A7%D9%84%D9%8A%20-%20%28%D8%A7%D9%85%D8%A7%D9%85%20%D8%AC%D8%A7%D9%85%D8%B9%D8%A9%20%D8%A7%D9%84%D9%86%D8%A7%D8%B5%D8%B1%29.jpg",
+    "image_blob_sha": "efacd3f4056ea3ba46fdd95e1740849c3245168c",
+    "original_image_path": "Breathless (À Bout de Souffle) (1960)/كافية نت - السنينة - امام مستشفى الكمالي - (امام جامعة الناصر).jpg"
+  },
+  "original": {
+    "folder_name": "Breathless (À Bout de Souffle) (1960)",
+    "folder_name_used_for_matching": false
+  },
+  "match": {
+    "status": "ready",
+    "confidence": 1.0,
+    "identity_source": "google_lens_official_tmdb_movie_id",
+    "identity_method": "lens_tmdb_movie_id_lookup",
+    "tmdb_id": 269,
+    "imdb_id": "tt0053472",
+    "folder_name_used_for_matching": false,
+    "reason": "TMDB movie details verified the official movie ID returned by Google Lens"
+  },
+  "wikipedia": {
+    "provider": "wikipedia_mediawiki_api",
+    "tmdb_provider": "tmdb_search_movie",
+    "status": "skipped_official_identity_resolved",
+    "identity_evidence": false,
+    "automatic_match_allowed": false,
+    "title_hints": [],
+    "wikipedia_query_count": 0,
+    "wikipedia_article_count": 0,
+    "tmdb_query_count": 0,
+    "tmdb_result_count": 0,
+    "exact_title_year_match_count": 0,
+    "wikipedia": {},
+    "queries": [],
+    "errors": [],
+    "wikidata": {
+      "provider": "wikidata_action_api",
+      "status": "skipped_official_identity_resolved",
+      "identity_evidence": false,
+      "automatic_match_allowed": false,
+      "candidate_count": 0,
+      "candidates": [],
+      "errors": []
+    }
+  },
+  "wikidata": {
+    "provider": "wikidata_action_api",
+    "status": "skipped_official_identity_resolved",
+    "identity_evidence": false,
+    "automatic_match_allowed": false,
+    "candidate_count": 0,
+    "candidates": [],
+    "errors": []
+  },
+  "catalog_sources": {
+    "status": "no_results",
+    "identity_evidence": false,
+    "automatic_match_allowed": false,
+    "afi_catalog": [],
+    "bfi_national_archive": []
+  },
+  "ocr": {
+    "provider": "rapidocr_onnxruntime_cpu",
+    "source": "poster_image_pixels",
+    "identity_evidence": false,
+    "status": "disabled_by_configuration",
+    "text_lines": [],
+    "title_hints": [],
+    "tmdb_suggestions": {
+      "provider": "tmdb_search_movie",
+      "status": "skipped_official_identity_resolved",
+      "identity_evidence": false,
+      "automatic_match_allowed": false,
+      "query_count": 0,
+      "queries": []
+    }
+  },
+  "reverse_image": {
+    "enabled": true,
+    "provider": "google_lens_brightdata",
+    "results": [
+      {
+        "title": "Breathless (A Bout De Souffle) - Jean-Luc Godard - Tallenge Store",
+        "url": "",
+        "url_candidates": [],
+        "source": "",
+        "content": "",
+        "provider": "google_lens_brightdata",
+        "position": 1,
+        "lens_identifiers": {
+          "tmdb_ids": [],
+          "imdb_ids": [],
+          "wikidata_ids": [],
+          "google_knowledge_graph_ids": [],
+          "asin_ids": [],
+          "google_play_ids": []
+        },
+        "lens_tab": "exact_matches",
+        "resolved_urls": [],
+        "resolved_url": "",
+        "url_resolution_status": "non_official_destination"
+      },
+      {
+        "title": "Breathless [DVD] [1960] - Amazon.com",
+        "url": "",
+        "url_candidates": [],
+        "source": "",
+        "content": "",
+        "provider": "google_lens_brightdata",
+        "position": 2,
+        "lens_identifiers": {
+          "tmdb_ids": [],
+          "imdb_ids": [],
+          "wikidata_ids": [],
+          "google_knowledge_graph_ids": [],
+          "asin_ids": [],
+          "google_play_ids": []
+        },
+        "lens_tab": "exact_matches",
+        "resolved_urls": [],
+        "resolved_url": "",
+        "url_resolution_status": "non_official_destination"
+      },
+      {
+        "title": "Breathless (1960) - Reviews — The Movie Database (TMDB)",
+        "url": "https://www.themoviedb.org/movie/269-a-bout-de-souffle/reviews",
+        "url_candidates": [
+          "https://www.themoviedb.org/movie/269-a-bout-de-souffle/reviews"
+        ],
+        "source": "",
+        "content": "",
+        "provider": "google_lens_brightdata",
+        "position": 3,
+        "lens_identifiers": {
+          "tmdb_ids": [],
+          "imdb_ids": [],
+          "wikidata_ids": [],
+          "google_knowledge_graph_ids": [],
+          "asin_ids": [],
+          "google_play_ids": []
+        },
+        "lens_tab": "exact_matches",
+        "resolved_urls": [
+          "https://www.themoviedb.org/movie/269-a-bout-de-souffle/reviews"
+        ],
+        "resolved_url": "https://www.themoviedb.org/movie/269-a-bout-de-souffle/reviews",
+        "url_resolution_status": "google_goto_resolved"
+      },
+      {
+        "title": "Breathless, Jean-Luc Godard - Pinterest",
+        "url": "",
+        "url_candidates": [],
+        "source": "",
+        "content": "",
+        "provider": "google_lens_brightdata",
+        "position": 4,
+        "lens_identifiers": {
+          "tmdb_ids": [],
+          "imdb_ids": [],
+          "wikidata_ids": [],
+          "google_knowledge_graph_ids": [],
+          "asin_ids": [],
+          "google_play_ids": []
+        },
+        "lens_tab": "exact_matches",
+        "resolved_urls": [],
+        "resolved_url": "",
+        "url_resolution_status": "google_goto_resolution_limit_or_block"
+      },
+      {
+        "title": "Breathless - 50th Anniversary Special Edition * Digitally Restored",
+        "url": "",
+        "url_candidates": [],
+        "source": "",
+        "content": "",
+        "provider": "google_lens_brightdata",
+        "position": 5,
+        "lens_identifiers": {
+          "tmdb_ids": [],
+          "imdb_ids": [],
+          "wikidata_ids": [],
+          "google_knowledge_graph_ids": [],
+          "asin_ids": [],
+          "google_play_ids": []
+        },
+        "lens_tab": "exact_matches",
+        "resolved_urls": [],
+        "resolved_url": "",
+        "url_resolution_status": "google_goto_resolution_limit_or_block"
+      },
+      {
+        "title": "Breathless - 50th Anniversary Special Edition * Digitally Restored",
+        "url": "",
+        "url_candidates": [],
+        "source": "",
+        "content": "",
+        "provider": "google_lens_brightdata",
+        "position": 6,
+        "lens_identifiers": {
+          "tmdb_ids": [],
+          "imdb_ids": [],
+          "wikidata_ids": [],
+          "google_knowledge_graph_ids": [],
+          "asin_ids": [],
+          "google_play_ids": []
+        },
+        "lens_tab": "exact_matches",
+        "resolved_urls": [],
+        "resolved_url": "",
+        "url_resolution_status": "google_goto_resolution_limit_or_block"
+      },
+      {
+        "title": "Breathless (1960) — The Movie Database (TMDB)",
+        "url": "",
+        "url_candidates": [],
+        "source": "",
+        "content": "",
+        "provider": "google_lens_brightdata",
+        "position": 7,
+        "lens_identifiers": {
+          "tmdb_ids": [],
+          "imdb_ids": [],
+          "wikidata_ids": [],
+          "google_knowledge_graph_ids": [],
+          "asin_ids": [],
+          "google_play_ids": []
+        },
+        "lens_tab": "exact_matches",
+        "resolved_urls": [],
+        "resolved_url": "",
+        "url_resolution_status": "google_goto_resolution_limit_or_block"
+      },
+      {
+        "title": "Breathless (1960) - Cast & Crew — The Movie Database (TMDB)",
+        "url": "",
+        "url_candidates": [],
+        "source": "",
+        "content": "",
+        "provider": "google_lens_brightdata",
+        "position": 8,
+        "lens_identifiers": {
+          "tmdb_ids": [],
+          "imdb_ids": [],
+          "wikidata_ids": [],
+          "google_knowledge_graph_ids": [],
+          "asin_ids": [],
+          "google_play_ids": []
+        },
+        "lens_tab": "exact_matches",
+        "resolved_urls": [],
+        "resolved_url": "",
+        "url_resolution_status": "google_goto_resolution_limit_or_block"
+      },
+      {
+        "title": "Breathless [DVD] [1960] - Amazon.de",
+        "url": "",
+        "url_candidates": [],
+        "source": "",
+        "content": "",
+        "provider": "google_lens_brightdata",
+        "position": 9,
+        "lens_identifiers": {
+          "tmdb_ids": [],
+          "imdb_ids": [],
+          "wikidata_ids": [],
+          "google_knowledge_graph_ids": [],
+          "asin_ids": [],
+          "google_play_ids": []
+        },
+        "lens_tab": "exact_matches",
+        "resolved_urls": [],
+        "resolved_url": "",
+        "url_resolution_status": "google_goto_resolution_limit_or_block"
+      },
+      {
+        "title": "Breathless - Amazon.se",
+        "url": "",
+        "url_candidates": [],
+        "source": "",
+        "content": "",
+        "provider": "google_lens_brightdata",
+        "position": 10,
+        "lens_identifiers": {
+          "tmdb_ids": [],
+          "imdb_ids": [],
+          "wikidata_ids": [],
+          "google_knowledge_graph_ids": [],
+          "asin_ids": [],
+          "google_play_ids": []
+        },
+        "lens_tab": "exact_matches",
+        "resolved_urls": [],
+        "resolved_url": "",
+        "url_resolution_status": "google_goto_resolution_limit_or_block"
+      },
+      {
+        "title": "Breathless - 50Th Anniversary Special Edition [DVD] (PG) - Amazon.ca",
+        "url": "",
+        "url_candidates": [],
+        "source": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSHeK8Ko7ZuAQou4bHgph4OVJWU7-QcEru39966GypBlm2AJXxFeBYhaEAt&s",
+        "content": "",
+        "provider": "google_lens_brightdata",
+        "position": 11,
+        "lens_identifiers": {
+          "tmdb_ids": [],
+          "imdb_ids": [],
+          "wikidata_ids": [],
+          "google_knowledge_graph_ids": [],
+          "asin_ids": [],
+          "google_play_ids": []
+        },
+        "lens_tab": "exact_matches",
+        "resolved_urls": [],
+        "resolved_url": "",
+        "url_resolution_status": "google_goto_resolution_limit_or_block"
+      },
+      {
+        "title": "Breathless - movie: where to watch streaming online - JustWatch",
+        "url": "",
+        "url_candidates": [],
+        "source": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSacngd2wYUgCbXWR20_x6sfS9eOW27MR2n8nRcTQrmSuNislMLYuHACkAG&s",
+        "content": "",
+        "provider": "google_lens_brightdata",
+        "position": 12,
+        "lens_identifiers": {
+          "tmdb_ids": [],
+          "imdb_ids": [],
+          "wikidata_ids": [],
+          "google_knowledge_graph_ids": [],
+          "asin_ids": [],
+          "google_play_ids": []
+        },
+        "lens_tab": "exact_matches",
+        "resolved_urls": [],
+        "resolved_url": "",
+        "url_resolution_status": "google_goto_resolution_limit_or_block"
+      },
+      {
+        "title": "Breathless (1960) - Posters — The Movie Database (TMDB)",
+        "url": "",
+        "url_candidates": [],
+        "source": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ2Fu33zOyYKMKCsEGZg9u1Vngl5hDKeUfPHD63iRqIhopRfIoA33gSz8gV&s",
+        "content": "",
+        "provider": "google_lens_brightdata",
+        "position": 13,
+        "lens_identifiers": {
+          "tmdb_ids": [],
+          "imdb_ids": [],
+          "wikidata_ids": [],
+          "google_knowledge_graph_ids": [],
+          "asin_ids": [],
+          "google_play_ids": []
+        },
+        "lens_tab": "exact_matches",
+        "resolved_urls": [],
+        "resolved_url": "",
+        "url_resolution_status": "google_goto_resolution_limit_or_block"
+      },
+      {
+        "title": "Breathless (1960) - IMDb",
+        "url": "",
+        "url_candidates": [],
+        "source": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTsiwicNFW_JIO8GffnUNJlfEaIle0EAiIQDicrA0xblimAYbRy1pFfCeBY&s",
+        "content": "",
+        "provider": "google_lens_brightdata",
+        "position": 14,
+        "lens_identifiers": {
+          "tmdb_ids": [],
+          "imdb_ids": [],
+          "wikidata_ids": [],
+          "google_knowledge_graph_ids": [],
+          "asin_ids": [],
+          "google_play_ids": []
+        },
+        "lens_tab": "exact_matches",
+        "resolved_urls": [],
+        "resolved_url": "",
+        "url_resolution_status": "google_goto_resolution_limit_or_block"
+      },
+      {
+        "title": "Breathless - Movies on Google Play",
+        "url": "https://play.google.com/store/movies/details?id=wVHa1-RuE74",
+        "url_candidates": [
+          "https://play.google.com/store/movies/details?id=wVHa1-RuE74"
+        ],
+        "source": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS6YdeLlCEsHa844MdVJOZiwRb-JZsgQNz2Vug4Gy4_rfrrCKgmJ4NUhD4G&s",
+        "content": "",
+        "provider": "google_lens_brightdata",
+        "position": 15,
+        "lens_identifiers": {
+          "tmdb_ids": [],
+          "imdb_ids": [],
+          "wikidata_ids": [],
+          "google_knowledge_graph_ids": [],
+          "asin_ids": [],
+          "google_play_ids": [
+            "wVHa1-RuE74"
+          ]
+        },
+        "lens_tab": "exact_matches",
+        "resolved_urls": [
+          "https://play.google.com/store/movies/details?id=wVHa1-RuE74"
+        ],
+        "resolved_url": "https://play.google.com/store/movies/details?id=wVHa1-RuE74"
+      },
+      {
+        "title": "Breathless – Movies on Google Play",
+        "url": "https://play.google.com/store/movies/details/Breathless?id=wVHa1-RuE74&hl=en_IE",
+        "url_candidates": [
+          "https://play.google.com/store/movies/details/Breathless?id=wVHa1-RuE74&hl=en_IE"
+        ],
+        "source": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS6YdeLlCEsHa844MdVJOZiwRb-JZsgQNz2Vug4Gy4_rfrrCKgmJ4NUhD4G&s",
+        "content": "",
+        "provider": "google_lens_brightdata",
+        "position": 16,
+        "lens_identifiers": {
+          "tmdb_ids": [],
+          "imdb_ids": [],
+          "wikidata_ids": [],
+          "google_knowledge_graph_ids": [],
+          "asin_ids": [],
+          "google_play_ids": [
+            "wVHa1-RuE74"
+          ]
+        },
+        "lens_tab": "exact_matches",
+        "resolved_urls": [
+          "https://play.google.com/store/movies/details/Breathless?id=wVHa1-RuE74&hl=en_IE"
+        ],
+        "resolved_url": "https://play.google.com/store/movies/details/Breathless?id=wVHa1-RuE74&hl=en_IE"
+      },
+      {
+        "title": "Breathless (1960) - Jean-Luc Godard | User Reviews - AllMovie",
+        "url": "",
+        "url_candidates": [],
+        "source": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROcvqS7O28zDb1QP1RepXDEa5jPDSQ9RjTKKwhAbn6OWNFAhJJ6Gmo4_qH&s",
+        "content": "",
+        "provider": "google_lens_brightdata",
+        "position": 17,
+        "lens_identifiers": {
+          "tmdb_ids": [],
+          "imdb_ids": [],
+          "wikidata_ids": [],
+          "google_knowledge_graph_ids": [],
+          "asin_ids": [],
+          "google_play_ids": []
+        },
+        "lens_tab": "exact_matches",
+        "resolved_urls": [],
+        "resolved_url": "",
+        "url_resolution_status": "google_goto_resolution_limit_or_block"
+      },
+      {
+        "title": "Breathless (1960) directed by Jean-Luc Godard • Reviews, film + cast",
+        "url": "",
+        "url_candidates": [],
+        "source": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRAbjBqsf1cX-5V232Njj3Ba0B1knZM7Cef59zQPemGgUiIyDVBljNYqiyo&s",
+        "content": "",
+        "provider": "google_lens_brightdata",
+        "position": 18,
+        "lens_identifiers": {
+          "tmdb_ids": [],
+          "imdb_ids": [],
+          "wikidata_ids": [],
+          "google_knowledge_graph_ids": [],
+          "asin_ids": [],
+          "google_play_ids": []
+        },
+        "lens_tab": "exact_matches",
+        "resolved_urls": [],
+        "resolved_url": "",
+        "url_resolution_status": "google_goto_resolution_limit_or_block"
+      },
+      {
+        "title": "'Breathless' review by Eri - Letterboxd",
+        "url": "",
+        "url_candidates": [],
+        "source": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTiHsRvBAjIYRF8GzDJfestW81uTSHnd4QEJ5tutwZynANXB2y2AGtdoTuH&s",
+        "content": "",
+        "provider": "google_lens_brightdata",
+        "position": 19,
+        "lens_identifiers": {
+          "tmdb_ids": [],
+          "imdb_ids": [],
+          "wikidata_ids": [],
+          "google_knowledge_graph_ids": [],
+          "asin_ids": [],
+          "google_play_ids": []
+        },
+        "lens_tab": "exact_matches",
+        "resolved_urls": [],
+        "resolved_url": "",
+        "url_resolution_status": "google_goto_resolution_limit_or_block"
+      },
+      {
+        "title": "DVD Releases: 'Breathless: 50th Anniversary Special Edition'",
+        "url": "",
+        "url_candidates": [],
+        "source": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSbsIsKb4hPZszT2SNIJK2s3K6Vzr_4Hl56yAOARYI2FR3lQEW2-k0GSdG-&s",
+        "content": "",
+        "provider": "google_lens_brightdata",
+        "position": 20,
+        "lens_identifiers": {
+          "tmdb_ids": [],
+          "imdb_ids": [],
+          "wikidata_ids": [],
+          "google_knowledge_graph_ids": [],
+          "asin_ids": [],
+          "google_play_ids": []
+        },
+        "lens_tab": "exact_matches",
+        "resolved_urls": [],
+        "resolved_url": "",
+        "url_resolution_status": "google_goto_resolution_limit_or_block"
+      },
+      {
+        "title": "Breathless streaming: where to watch movie online? - JustWatch",
+        "url": "",
+        "url_candidates": [],
+        "source": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSacngd2wYUgCbXWR20_x6sfS9eOW27MR2n8nRcTQrmSuNislMLYuHACkAG&s",
+        "content": "",
+        "provider": "google_lens_brightdata",
+        "position": 21,
+        "lens_identifiers": {
+          "tmdb_ids": [],
+          "imdb_ids": [],
+          "wikidata_ids": [],
+          "google_knowledge_graph_ids": [],
+          "asin_ids": [],
+          "google_play_ids": []
+        },
+        "lens_tab": "exact_matches",
+        "resolved_urls": [],
+        "resolved_url": "",
+        "url_resolution_status": "google_goto_resolution_limit_or_block"
+      },
+      {
+        "title": "The Revolutionary Wave of French New Wave Cinema | by Rudylee",
+        "url": "",
+        "url_candidates": [],
+        "source": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS8To_HjUtMb2SHeBYgi4K8dJFy72YQZOF3LCu1OYj_wr3HVucWst619qC3&s",
+        "content": "",
+        "provider": "google_lens_brightdata",
+        "position": 22,
+        "lens_identifiers": {
+          "tmdb_ids": [],
+          "imdb_ids": [],
+          "wikidata_ids": [],
+          "google_knowledge_graph_ids": [],
+          "asin_ids": [],
+          "google_play_ids": []
+        },
+        "lens_tab": "exact_matches",
+        "resolved_urls": [],
+        "resolved_url": "",
+        "url_resolution_status": "google_goto_resolution_limit_or_block"
+      },
+      {
+        "title": "Breathless 50th Anniversary DVD Release - FILMdetail",
+        "url": "",
+        "url_candidates": [],
+        "source": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTF45M_ch-m8t0vQOBTNuCy_OuDLetmAXwzj3yjWNo52BCpHq2l1ryVvPfK&s",
+        "content": "",
+        "provider": "google_lens_brightdata",
+        "position": 23,
+        "lens_identifiers": {
+          "tmdb_ids": [],
+          "imdb_ids": [],
+          "wikidata_ids": [],
+          "google_knowledge_graph_ids": [],
+          "asin_ids": [],
+          "google_play_ids": []
+        },
+        "lens_tab": "exact_matches",
+        "resolved_urls": [],
+        "resolved_url": "",
+        "url_resolution_status": "google_goto_resolution_limit_or_block"
+      },
+      {
+        "title": "À bout de souffle (1960) British dvd movie cover - CineMaterial",
+        "url": "",
+        "url_candidates": [],
+        "source": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcShtmdNlJmKoehZ-XuDTFNqF6c5hH_kn6-7xXHCGf3OZ7jJM-7rQOSI2DD5&s",
+        "content": "",
+        "provider": "google_lens_brightdata",
+        "position": 24,
+        "lens_identifiers": {
+          "tmdb_ids": [],
+          "imdb_ids": [],
+          "wikidata_ids": [],
+          "google_knowledge_graph_ids": [],
+          "asin_ids": [],
+          "google_play_ids": []
+        },
+        "lens_tab": "exact_matches",
+        "resolved_urls": [],
+        "resolved_url": "",
+        "url_resolution_status": "google_goto_resolution_limit_or_block"
+      },
+      {
+        "title": "When And Where To Watch Breathless(1961) On OTT - Justdial",
+        "url": "",
+        "url_candidates": [],
+        "source": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ7iszfwktyqkZ8PTjqawIW-sEB9ONmddh2WIuALqWjpDY68sVSuBNQYI8F&s",
+        "content": "",
+        "provider": "google_lens_brightdata",
+        "position": 25,
+        "lens_identifiers": {
+          "tmdb_ids": [],
+          "imdb_ids": [],
+          "wikidata_ids": [],
+          "google_knowledge_graph_ids": [],
+          "asin_ids": [],
+          "google_play_ids": []
+        },
+        "lens_tab": "exact_matches",
+        "resolved_urls": [],
+        "resolved_url": "",
+        "url_resolution_status": "google_goto_resolution_limit_or_block"
+      },
+      {
+        "title": "Where to Watch Breathless (1960) - The Country Network",
+        "url": "",
+        "url_candidates": [],
+        "source": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTjdQwqfg4o28bl1CbAwdQE1TOFG63eRVMfr8UJgEC8qbuDN-yjdh-YDPXm&s",
+        "content": "",
+        "provider": "google_lens_brightdata",
+        "position": 26,
+        "lens_identifiers": {
+          "tmdb_ids": [],
+          "imdb_ids": [],
+          "wikidata_ids": [],
+          "google_knowledge_graph_ids": [],
+          "asin_ids": [],
+          "google_play_ids": []
+        },
+        "lens_tab": "exact_matches",
+        "resolved_urls": [],
+        "resolved_url": "",
+        "url_resolution_status": "google_goto_resolution_limit_or_block"
+      },
+      {
+        "title": "Breathless | Godalming Film Society",
+        "url": "",
+        "url_candidates": [],
+        "source": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTW5GA16jAB6T4iB-75U6qKgniwFJ4xLD2mtno72VEycLorTrmH89q4Hs48&s",
+        "content": "",
+        "provider": "google_lens_brightdata",
+        "position": 27,
+        "lens_identifiers": {
+          "tmdb_ids": [],
+          "imdb_ids": [],
+          "wikidata_ids": [],
+          "google_knowledge_graph_ids": [],
+          "asin_ids": [],
+          "google_play_ids": []
+        },
+        "lens_tab": "exact_matches",
+        "resolved_urls": [],
+        "resolved_url": "",
+        "url_resolution_status": "google_goto_resolution_limit_or_block"
+      },
+      {
+        "title": "Open Breathless in Callsheet",
+        "url": "",
+        "url_candidates": [],
+        "source": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTvuXqeTswuEkBiZFIu3mujsF12yLirVNQAILMXni8astAbastqAf_bKbK9&s",
+        "content": "",
+        "provider": "google_lens_brightdata",
+        "position": 28,
+        "lens_identifiers": {
+          "tmdb_ids": [],
+          "imdb_ids": [],
+          "wikidata_ids": [],
+          "google_knowledge_graph_ids": [],
+          "asin_ids": [],
+          "google_play_ids": []
+        },
+        "lens_tab": "exact_matches",
+        "resolved_urls": [],
+        "resolved_url": "",
+        "url_resolution_status": "google_goto_resolution_limit_or_block"
+      },
+      {
+        "title": "Breathless - movie: where to watch stream online - JustWatch",
+        "url": "",
+        "url_candidates": [],
+        "source": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSacngd2wYUgCbXWR20_x6sfS9eOW27MR2n8nRcTQrmSuNislMLYuHACkAG&s",
+        "content": "",
+        "provider": "google_lens_brightdata",
+        "position": 29,
+        "lens_identifiers": {
+          "tmdb_ids": [],
+          "imdb_ids": [],
+          "wikidata_ids": [],
+          "google_knowledge_graph_ids": [],
+          "asin_ids": [],
+          "google_play_ids": []
+        },
+        "lens_tab": "exact_matches",
+        "resolved_urls": [],
+        "resolved_url": "",
+        "url_resolution_status": "google_goto_resolution_limit_or_block"
+      },
+      {
+        "title": "Breathless (1960) A small-time hood shoots a cop and goes to ...",
+        "url": "",
+        "url_candidates": [],
+        "source": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSUqk4qQAFdLchYagEWUO5jdr9sWBIdexHehokShIDaFe6ICzmhgq5yoY5B&s",
+        "content": "",
+        "provider": "google_lens_brightdata",
+        "position": 30,
+        "lens_identifiers": {
+          "tmdb_ids": [],
+          "imdb_ids": [],
+          "wikidata_ids": [],
+          "google_knowledge_graph_ids": [],
+          "asin_ids": [],
+          "google_play_ids": []
+        },
+        "lens_tab": "exact_matches",
+        "resolved_urls": [],
+        "resolved_url": "",
+        "url_resolution_status": "google_goto_resolution_limit_or_block"
+      },
+      {
+        "title": "Starts Friday, September 4th** Jean-Luc Godard's highly influential ...",
+        "url": "",
+        "url_candidates": [],
+        "source": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQHK7Bv6C4-8xQlUJ7ntmFhf_onTsgOpG3Q8eWco03UAbppL-fZsZHTYFC-&s",
+        "content": "",
+        "provider": "google_lens_brightdata",
+        "position": 31,
+        "lens_identifiers": {
+          "tmdb_ids": [],
+          "imdb_ids": [],
+          "wikidata_ids": [],
+          "google_knowledge_graph_ids": [],
+          "asin_ids": [],
+          "google_play_ids": []
+        },
+        "lens_tab": "exact_matches",
+        "resolved_urls": [],
+        "resolved_url": "",
+        "url_resolution_status": "google_goto_resolution_limit_or_block"
+      },
+      {
+        "title": "#Classics #Tribute Godard's breakthrough masterpiece #Breathless ...",
+        "url": "",
+        "url_candidates": [],
+        "source": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT37IJ2Fx-cYwARkU6W5rwK-dMlf6V-qFeXZyqQ3ucrHqvis01l70bPllAt&s",
+        "content": "",
+        "provider": "google_lens_brightdata",
+        "position": 32,
+        "lens_identifiers": {
+          "tmdb_ids": [],
+          "imdb_ids": [],
+          "wikidata_ids": [],
+          "google_knowledge_graph_ids": [],
+          "asin_ids": [],
+          "google_play_ids": []
+        },
+        "lens_tab": "exact_matches",
+        "resolved_urls": [],
+        "resolved_url": "",
+        "url_resolution_status": "google_goto_resolution_limit_or_block"
+      },
+      {
+        "title": "Breathless (A Bout De Souffle) Tickets & Showtimes Near Me - Fever",
+        "url": "",
+        "url_candidates": [],
+        "source": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSOWl2YIz_9821EOX0ACaBu1pm6B51alqX7qR5FOtO_BOWe9a-MpNywkzYa&s",
+        "content": "",
+        "provider": "google_lens_brightdata",
+        "position": 33,
+        "lens_identifiers": {
+          "tmdb_ids": [],
+          "imdb_ids": [],
+          "wikidata_ids": [],
+          "google_knowledge_graph_ids": [],
+          "asin_ids": [],
+          "google_play_ids": []
+        },
+        "lens_tab": "exact_matches",
+        "resolved_urls": [],
+        "resolved_url": "",
+        "url_resolution_status": "google_goto_resolution_limit_or_block"
+      },
+      {
+        "title": "Red Dirt Film Club presents Breathless (1960)",
+        "url": "",
+        "url_candidates": [],
+        "source": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS2M3HNp0y5SUvXPNYawuCwEzmlX80xp2onW35m-zINAFuuUxqpZwGZxX-D&s",
+        "content": "",
+        "provider": "google_lens_brightdata",
+        "position": 34,
+        "lens_identifiers": {
+          "tmdb_ids": [],
+          "imdb_ids": [],
+          "wikidata_ids": [],
+          "google_knowledge_graph_ids": [],
+          "asin_ids": [],
+          "google_play_ids": []
+        },
+        "lens_tab": "exact_matches",
+        "resolved_urls": [],
+        "resolved_url": "",
+        "url_resolution_status": "google_goto_resolution_limit_or_block"
+      },
+      {
+        "title": "French new wave film breathless released in 1960 - Facebook",
+        "url": "",
+        "url_candidates": [],
+        "source": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTAtDwIPi7cvFbAuh00yoi-9YGFYIy3MfGcsklYybSUPgJixdnOLB5_qks8&s",
+        "content": "",
+        "provider": "google_lens_brightdata",
+        "position": 35,
+        "lens_identifiers": {
+          "tmdb_ids": [],
+          "imdb_ids": [],
+          "wikidata_ids": [],
+          "google_knowledge_graph_ids": [],
+          "asin_ids": [],
+          "google_play_ids": []
+        },
+        "lens_tab": "exact_matches",
+        "resolved_urls": [],
+        "resolved_url": "",
+        "url_resolution_status": "google_goto_resolution_limit_or_block"
+      },
+      {
+        "title": "'Breathless' review by Rida • Letterboxd",
+        "url": "",
+        "url_candidates": [],
+        "source": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTiHsRvBAjIYRF8GzDJfestW81uTSHnd4QEJ5tutwZynANXB2y2AGtdoTuH&s",
+        "content": "",
+        "provider": "google_lens_brightdata",
+        "position": 36,
+        "lens_identifiers": {
+          "tmdb_ids": [],
+          "imdb_ids": [],
+          "wikidata_ids": [],
+          "google_knowledge_graph_ids": [],
+          "asin_ids": [],
+          "google_play_ids": []
+        },
+        "lens_tab": "exact_matches",
+        "resolved_urls": [],
+        "resolved_url": "",
+        "url_resolution_status": "google_goto_resolution_limit_or_block"
+      },
+      {
+        "title": "'Breathless' review by Hutch - Letterboxd",
+        "url": "",
+        "url_candidates": [],
+        "source": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTiHsRvBAjIYRF8GzDJfestW81uTSHnd4QEJ5tutwZynANXB2y2AGtdoTuH&s",
+        "content": "",
+        "provider": "google_lens_brightdata",
+        "position": 37,
+        "lens_identifiers": {
+          "tmdb_ids": [],
+          "imdb_ids": [],
+          "wikidata_ids": [],
+          "google_knowledge_graph_ids": [],
+          "asin_ids": [],
+          "google_play_ids": []
+        },
+        "lens_tab": "exact_matches",
+        "resolved_urls": [],
+        "resolved_url": "",
+        "url_resolution_status": "google_goto_resolution_limit_or_block"
+      },
+      {
+        "title": "Breathless (1960) | Synopsis, Movie Info, Moods, Themes and Related",
+        "url": "",
+        "url_candidates": [],
+        "source": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROcvqS7O28zDb1QP1RepXDEa5jPDSQ9RjTKKwhAbn6OWNFAhJJ6Gmo4_qH&s",
+        "content": "",
+        "provider": "google_lens_brightdata",
+        "position": 38,
+        "lens_identifiers": {
+          "tmdb_ids": [],
+          "imdb_ids": [],
+          "wikidata_ids": [],
+          "google_knowledge_graph_ids": [],
+          "asin_ids": [],
+          "google_play_ids": []
+        },
+        "lens_tab": "exact_matches",
+        "resolved_urls": [],
+        "resolved_url": "",
+        "url_resolution_status": "google_goto_resolution_limit_or_block"
+      },
+      {
+        "title": "Breathless (1960) - Academy Cinemas",
+        "url": "",
+        "url_candidates": [],
+        "source": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT_3uhHp3SQBEK6w_O5dCASgncOm2mXEH5c7YTs-Pzfhlub6hizDnj3YXA2&s",
+        "content": "",
+        "provider": "google_lens_brightdata",
+        "position": 39,
+        "lens_identifiers": {
+          "tmdb_ids": [],
+          "imdb_ids": [],
+          "wikidata_ids": [],
+          "google_knowledge_graph_ids": [],
+          "asin_ids": [],
+          "google_play_ids": []
+        },
+        "lens_tab": "exact_matches",
+        "resolved_urls": [],
+        "resolved_url": "",
+        "url_resolution_status": "google_goto_resolution_limit_or_block"
+      },
+      {
+        "title": "Breathless (1960) • Rent on Letterboxd Video Store",
+        "url": "",
+        "url_candidates": [],
+        "source": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTe2O_I4vOjSBVHi4ilxQf3_vIL1Eoo35vTvHaLTdiCHcnyvhTfHV6buW0i&s",
+        "content": "",
+        "provider": "google_lens_brightdata",
+        "position": 40,
+        "lens_identifiers": {
+          "tmdb_ids": [],
+          "imdb_ids": [],
+          "wikidata_ids": [],
+          "google_knowledge_graph_ids": [],
+          "asin_ids": [],
+          "google_play_ids": []
+        },
+        "lens_tab": "exact_matches",
+        "resolved_urls": [],
+        "resolved_url": "",
+        "url_resolution_status": "google_goto_resolution_limit_or_block"
+      },
+      {
+        "title": "Breathless Muenzinger Auditorium Sun September 27, 2:00 PM",
+        "url": "",
+        "url_candidates": [],
+        "source": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQHH6OPftaHDfl9ctfLJeM88lbXCOun14UUiAyKn7LytOtxivHZSkkD3t9t&s",
+        "content": "",
+        "provider": "google_lens_brightdata",
+        "position": 41,
+        "lens_identifiers": {
+          "tmdb_ids": [],
+          "imdb_ids": [],
+          "wikidata_ids": [],
+          "google_knowledge_graph_ids": [],
+          "asin_ids": [],
+          "google_play_ids": []
+        },
+        "lens_tab": "exact_matches",
+        "resolved_urls": [],
+        "resolved_url": "",
+        "url_resolution_status": "google_goto_resolution_limit_or_block"
+      },
+      {
+        "title": "CinemaSon2001's review of Breathless - Criticless",
+        "url": "",
+        "url_candidates": [],
+        "source": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTj2_1tF7GtSnVp-GJxNASGYrlSVpHidYvQgMoAqMlo_O57QAPLTiUmkySF&s",
+        "content": "",
+        "provider": "google_lens_brightdata",
+        "position": 42,
+        "lens_identifiers": {
+          "tmdb_ids": [],
+          "imdb_ids": [],
+          "wikidata_ids": [],
+          "google_knowledge_graph_ids": [],
+          "asin_ids": [],
+          "google_play_ids": []
+        },
+        "lens_tab": "exact_matches",
+        "resolved_urls": [],
+        "resolved_url": "",
+        "url_resolution_status": "google_goto_resolution_limit_or_block"
+      },
+      {
+        "title": "When And Where To Watch Breathless(1961) On OTT - Justdial",
+        "url": "",
+        "url_candidates": [],
+        "source": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRfi7bopPWBziBUoLl5NpBrN2awqiVwAL9Vrp2pffghwnc9gNSVgUxX5RqX&s",
+        "content": "",
+        "provider": "google_lens_brightdata",
+        "position": 43,
+        "lens_identifiers": {
+          "tmdb_ids": [],
+          "imdb_ids": [],
+          "wikidata_ids": [],
+          "google_knowledge_graph_ids": [],
+          "asin_ids": [],
+          "google_play_ids": []
+        },
+        "lens_tab": "exact_matches",
+        "resolved_urls": [],
+        "resolved_url": "",
+        "url_resolution_status": "google_goto_resolution_limit_or_block"
+      },
+      {
+        "title": "À bout de souffle - Tiff.ro",
+        "url": "",
+        "url_candidates": [],
+        "source": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRGGL-EHYHaa-v3ZJJyQER9ZYUeflDyLqUa8w-Us28mH4M-vgWU9RbU9ZJE&s",
+        "content": "",
+        "provider": "google_lens_brightdata",
+        "position": 44,
+        "lens_identifiers": {
+          "tmdb_ids": [],
+          "imdb_ids": [],
+          "wikidata_ids": [],
+          "google_knowledge_graph_ids": [],
+          "asin_ids": [],
+          "google_play_ids": []
+        },
+        "lens_tab": "exact_matches",
+        "resolved_urls": [],
+        "resolved_url": "",
+        "url_resolution_status": "google_goto_resolution_limit_or_block"
+      },
+      {
+        "title": "Breathless 1960 Godard Movie Poster Breathless (1960) Directed ...",
+        "url": "",
+        "url_candidates": [],
+        "source": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRAbjBqsf1cX-5V232Njj3Ba0B1knZM7Cef59zQPemGgUiIyDVBljNYqiyo&s",
+        "content": "",
+        "provider": "google_lens_brightdata",
+        "position": 45,
+        "lens_identifiers": {
+          "tmdb_ids": [],
+          "imdb_ids": [],
+          "wikidata_ids": [],
+          "google_knowledge_graph_ids": [],
+          "asin_ids": [],
+          "google_play_ids": []
+        },
+        "lens_tab": "exact_matches",
+        "resolved_urls": [],
+        "resolved_url": "",
+        "url_resolution_status": "google_goto_resolution_limit_or_block"
+      },
+      {
+        "title": "A Bout De Souffle Film Poster Breathless (A Bout De Souffle) Jean ...",
+        "url": "",
+        "url_candidates": [],
+        "source": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQAnVPV2b54JQVmBZGU-nVhidK9Z3uQ14r--JrdqqfcsXUU3VzqmdeYNkzR&s",
+        "content": "",
+        "provider": "google_lens_brightdata",
+        "position": 46,
+        "lens_identifiers": {
+          "tmdb_ids": [],
+          "imdb_ids": [],
+          "wikidata_ids": [],
+          "google_knowledge_graph_ids": [],
+          "asin_ids": [],
+          "google_play_ids": []
+        },
+        "lens_tab": "exact_matches",
+        "resolved_urls": [],
+        "resolved_url": "",
+        "url_resolution_status": "google_goto_resolution_limit_or_block"
+      },
+      {
+        "title": "Breathless [Region 2] : DVD - Amazon.co.jp",
+        "url": "",
+        "url_candidates": [],
+        "source": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSHeK8Ko7ZuAQou4bHgph4OVJWU7-QcEru39966GypBlm2AJXxFeBYhaEAt&s",
+        "content": "",
+        "provider": "google_lens_brightdata",
+        "position": 47,
+        "lens_identifiers": {
+          "tmdb_ids": [],
+          "imdb_ids": [],
+          "wikidata_ids": [],
+          "google_knowledge_graph_ids": [],
+          "asin_ids": [],
+          "google_play_ids": []
+        },
+        "lens_tab": "exact_matches",
+        "resolved_urls": [],
+        "resolved_url": "",
+        "url_resolution_status": "google_goto_resolution_limit_or_block"
+      },
+      {
+        "title": "Tag: breathless - FILMdetail",
+        "url": "",
+        "url_candidates": [],
+        "source": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTF45M_ch-m8t0vQOBTNuCy_OuDLetmAXwzj3yjWNo52BCpHq2l1ryVvPfK&s",
+        "content": "",
+        "provider": "google_lens_brightdata",
+        "position": 48,
+        "lens_identifiers": {
+          "tmdb_ids": [],
+          "imdb_ids": [],
+          "wikidata_ids": [],
+          "google_knowledge_graph_ids": [],
+          "asin_ids": [],
+          "google_play_ids": []
+        },
+        "lens_tab": "exact_matches",
+        "resolved_urls": [],
+        "resolved_url": "",
+        "url_resolution_status": "google_goto_resolution_limit_or_block"
+      },
+      {
+        "title": "Breathless (1960) - Cinematic Stills, Visual Inspiration ... - Genery",
+        "url": "",
+        "url_candidates": [],
+        "source": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSPOeBLzBHFbtBQuiUPxm5M9y5T3noCddPmsepZtIfYyaXlJAIYZ4iQ9gaF&s",
+        "content": "",
+        "provider": "google_lens_brightdata",
+        "position": 49,
+        "lens_identifiers": {
+          "tmdb_ids": [],
+          "imdb_ids": [],
+          "wikidata_ids": [],
+          "google_knowledge_graph_ids": [],
+          "asin_ids": [],
+          "google_play_ids": []
+        },
+        "lens_tab": "exact_matches",
+        "resolved_urls": [],
+        "resolved_url": "",
+        "url_resolution_status": "google_goto_resolution_limit_or_block"
+      },
+      {
+        "title": "'Breathless' review by Nick Davis - Letterboxd",
+        "url": "",
+        "url_candidates": [],
+        "source": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTiHsRvBAjIYRF8GzDJfestW81uTSHnd4QEJ5tutwZynANXB2y2AGtdoTuH&s",
+        "content": "",
+        "provider": "google_lens_brightdata",
+        "position": 50,
+        "lens_identifiers": {
+          "tmdb_ids": [],
+          "imdb_ids": [],
+          "wikidata_ids": [],
+          "google_knowledge_graph_ids": [],
+          "asin_ids": [],
+          "google_play_ids": []
+        },
+        "lens_tab": "exact_matches",
+        "resolved_urls": [],
+        "resolved_url": "",
+        "url_resolution_status": "google_goto_resolution_limit_or_block"
+      },
+      {
+        "title": "BREATHLESS: 50TH ANNIVERSARY EDITION - GFD Film Library",
+        "url": "",
+        "url_candidates": [],
+        "source": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQkHa4maNlJ3TERmqmTqNzBx0RJ7altSZE6yDgcvATLUxz9JYk4C9Nbr9R8&s",
+        "content": "",
+        "provider": "google_lens_brightdata",
+        "position": 51,
+        "lens_identifiers": {
+          "tmdb_ids": [],
+          "imdb_ids": [],
+          "wikidata_ids": [],
+          "google_knowledge_graph_ids": [],
+          "asin_ids": [],
+          "google_play_ids": []
+        },
+        "lens_tab": "exact_matches",
+        "resolved_urls": [],
+        "resolved_url": "",
+        "url_resolution_status": "google_goto_resolution_limit_or_block"
+      },
+      {
+        "title": "'Breathless' review by itscharlibb - Letterboxd",
+        "url": "",
+        "url_candidates": [],
+        "source": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTiHsRvBAjIYRF8GzDJfestW81uTSHnd4QEJ5tutwZynANXB2y2AGtdoTuH&s",
+        "content": "",
+        "provider": "google_lens_brightdata",
+        "position": 52,
+        "lens_identifiers": {
+          "tmdb_ids": [],
+          "imdb_ids": [],
+          "wikidata_ids": [],
+          "google_knowledge_graph_ids": [],
+          "asin_ids": [],
+          "google_play_ids": []
+        },
+        "lens_tab": "exact_matches",
+        "resolved_urls": [],
+        "resolved_url": "",
+        "url_resolution_status": "google_goto_resolution_limit_or_block"
+      },
+      {
+        "title": "About the DVD - Breathless: 50th Anniversary - myReviewer.com",
+        "url": "",
+        "url_candidates": [],
+        "source": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTQrcSYkCiLgtiErKv3KihoGYhRgBeBUb5HCZp6g7s6vj2e6G2R0Sw-UsNq&s",
+        "content": "",
+        "provider": "google_lens_brightdata",
+        "position": 53,
+        "lens_identifiers": {
+          "tmdb_ids": [],
+          "imdb_ids": [],
+          "wikidata_ids": [],
+          "google_knowledge_graph_ids": [],
+          "asin_ids": [],
+          "google_play_ids": []
+        },
+        "lens_tab": "exact_matches",
+        "resolved_urls": [],
+        "resolved_url": "",
+        "url_resolution_status": "google_goto_resolution_limit_or_block"
+      },
+      {
+        "title": "Liliane Dreyfus - The Movie Database",
+        "url": "",
+        "url_candidates": [],
+        "source": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSxtAb_ChF8KMSvBMuY20eEDcD1C-1J9iVwr9Ym3XpN0MTxoF1e8oZrS-ZZ&s",
+        "content": "",
+        "provider": "google_lens_brightdata",
+        "position": 54,
+        "lens_identifiers": {
+          "tmdb_ids": [],
+          "imdb_ids": [],
+          "wikidata_ids": [],
+          "google_knowledge_graph_ids": [],
+          "asin_ids": [],
+          "google_play_ids": []
+        },
+        "lens_tab": "exact_matches",
+        "resolved_urls": [],
+        "resolved_url": "",
+        "url_resolution_status": "google_goto_resolution_limit_or_block"
+      },
+      {
+        "title": "Breathless - الأفلام على Google Play",
+        "url": "https://play.google.com/store/movies/details/Breathless?id=wVHa1-RuE74&hl=ar",
+        "url_candidates": [
+          "https://play.google.com/store/movies/details/Breathless?id=wVHa1-RuE74&hl=ar"
+        ],
+        "source": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS6YdeLlCEsHa844MdVJOZiwRb-JZsgQNz2Vug4Gy4_rfrrCKgmJ4NUhD4G&s",
+        "content": "",
+        "provider": "google_lens_brightdata",
+        "position": 55,
+        "lens_identifiers": {
+          "tmdb_ids": [],
+          "imdb_ids": [],
+          "wikidata_ids": [],
+          "google_knowledge_graph_ids": [],
+          "asin_ids": [],
+          "google_play_ids": [
+            "wVHa1-RuE74"
+          ]
+        },
+        "lens_tab": "exact_matches",
+        "resolved_urls": [
+          "https://play.google.com/store/movies/details/Breathless?id=wVHa1-RuE74&hl=ar"
+        ],
+        "resolved_url": "https://play.google.com/store/movies/details/Breathless?id=wVHa1-RuE74&hl=ar"
+      },
+      {
+        "title": "Liliane Robin - The Movie Database",
+        "url": "",
+        "url_candidates": [],
+        "source": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSxtAb_ChF8KMSvBMuY20eEDcD1C-1J9iVwr9Ym3XpN0MTxoF1e8oZrS-ZZ&s",
+        "content": "",
+        "provider": "google_lens_brightdata",
+        "position": 56,
+        "lens_identifiers": {
+          "tmdb_ids": [],
+          "imdb_ids": [],
+          "wikidata_ids": [],
+          "google_knowledge_graph_ids": [],
+          "asin_ids": [],
+          "google_play_ids": []
+        },
+        "lens_tab": "exact_matches",
+        "resolved_urls": [],
+        "resolved_url": "",
+        "url_resolution_status": "google_goto_resolution_limit_or_block"
+      },
+      {
+        "title": "Breathless (1961) – Movie, Trailer & Showtimes | Cineamo",
+        "url": "",
+        "url_candidates": [],
+        "source": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTqI-fukgV6Mcd_D_KERh_gOgk_NK1FI65LZOk9WmVVRmI4LJ9eKU37VHrt&s",
+        "content": "",
+        "provider": "google_lens_brightdata",
+        "position": 57,
+        "lens_identifiers": {
+          "tmdb_ids": [],
+          "imdb_ids": [],
+          "wikidata_ids": [],
+          "google_knowledge_graph_ids": [],
+          "asin_ids": [],
+          "google_play_ids": []
+        },
+        "lens_tab": "exact_matches",
+        "resolved_urls": [],
+        "resolved_url": "",
+        "url_resolution_status": "google_goto_resolution_limit_or_block"
+      },
+      {
+        "title": "We have such an epic line-up this week! Wishing you all a happy ...",
+        "url": "",
+        "url_candidates": [],
+        "source": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSc8V40xWRhQJl6bN7OiuEvClCx__GCGwpvHyHI4ukl8-8e2mVy3J6Jv-R8&s",
+        "content": "",
+        "provider": "google_lens_brightdata",
+        "position": 58,
+        "lens_identifiers": {
+          "tmdb_ids": [],
+          "imdb_ids": [],
+          "wikidata_ids": [],
+          "google_knowledge_graph_ids": [],
+          "asin_ids": [],
+          "google_play_ids": []
+        },
+        "lens_tab": "exact_matches",
+        "resolved_urls": [],
+        "resolved_url": "",
+        "url_resolution_status": "google_goto_resolution_limit_or_block"
+      },
+      {
+        "title": "Breathless - Brain Dead Studios",
+        "url": "",
+        "url_candidates": [],
+        "source": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSQx3XgYC0Dm6qAEv03dUUYqm7ZyvbtrQ3ndGOl8FcYJQFQpb8c2Y2n0YRX&s",
+        "content": "",
+        "provider": "google_lens_brightdata",
+        "position": 59,
+        "lens_identifiers": {
+          "tmdb_ids": [],
+          "imdb_ids": [],
+          "wikidata_ids": [],
+          "google_knowledge_graph_ids": [],
+          "asin_ids": [],
+          "google_play_ids": []
+        },
+        "lens_tab": "exact_matches",
+        "resolved_urls": [],
+        "resolved_url": "",
+        "url_resolution_status": "google_goto_resolution_limit_or_block"
+      },
+      {
+        "title": "Breathless (Differently) - Alternative History - Fandom",
+        "url": "",
+        "url_candidates": [],
+        "source": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSx9cy-XtVWuxRZrQGH2pSkbt9U9OPIOeo8vn2wkOFXRRTxKhrD-rv5WbD8&s",
+        "content": "",
+        "provider": "google_lens_brightdata",
+        "position": 60,
+        "lens_identifiers": {
+          "tmdb_ids": [],
+          "imdb_ids": [],
+          "wikidata_ids": [],
+          "google_knowledge_graph_ids": [],
+          "asin_ids": [],
+          "google_play_ids": []
+        },
+        "lens_tab": "exact_matches",
+        "resolved_urls": [],
+        "resolved_url": "",
+        "url_resolution_status": "google_goto_resolution_limit_or_block"
+      },
+      {
+        "title": "Watch: Breathless (dir. Jean-Luc Godard, 1960) - ACMI Cinema 3",
+        "url": "",
+        "url_candidates": [],
+        "source": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR5IZ6ZGDI8CSwQWJNgptY8YFN4WMFOwluBzRwIhDg64mC85uwjj5zUrzvP&s",
+        "content": "",
+        "provider": "google_lens_brightdata",
+        "position": 61,
+        "lens_identifiers": {
+          "tmdb_ids": [],
+          "imdb_ids": [],
+          "wikidata_ids": [],
+          "google_knowledge_graph_ids": [],
+          "asin_ids": [],
+          "google_play_ids": []
+        },
+        "lens_tab": "exact_matches",
+        "resolved_urls": [],
+        "resolved_url": "",
+        "url_resolution_status": "google_goto_resolution_limit_or_block"
+      },
+      {
+        "title": "Breathless film poster, Breathless godard poster, French new wave ...",
+        "url": "",
+        "url_candidates": [],
+        "source": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR7KzxkugpTwL2C59D9ay8sy6bI1C7Nh2KEIqXpO6wgQxQ2VDXQcnmny6mv&s",
+        "content": "",
+        "provider": "google_lens_brightdata",
+        "position": 62,
+        "lens_identifiers": {
+          "tmdb_ids": [],
+          "imdb_ids": [],
+          "wikidata_ids": [],
+          "google_knowledge_graph_ids": [],
+          "asin_ids": [],
+          "google_play_ids": []
+        },
+        "lens_tab": "exact_matches",
+        "resolved_urls": [],
+        "resolved_url": "",
+        "url_resolution_status": "google_goto_resolution_limit_or_block"
+      },
+      {
+        "title": "Breathless (1960) - Moxie Cinema",
+        "url": "",
+        "url_candidates": [],
+        "source": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSNOff46_NQoZpHZVMsbul8RRxkmGDdfC9kPoRNjFgj_YizNKx4Poxki67o&s",
+        "content": "",
+        "provider": "google_lens_brightdata",
+        "position": 63,
+        "lens_identifiers": {
+          "tmdb_ids": [],
+          "imdb_ids": [],
+          "wikidata_ids": [],
+          "google_knowledge_graph_ids": [],
+          "asin_ids": [],
+          "google_play_ids": []
+        },
+        "lens_tab": "exact_matches",
+        "resolved_urls": [],
+        "resolved_url": "",
+        "url_resolution_status": "google_goto_resolution_limit_or_block"
+      },
+      {
+        "title": "subtitles film club | - Instagram",
+        "url": "",
+        "url_candidates": [],
+        "source": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQHK7Bv6C4-8xQlUJ7ntmFhf_onTsgOpG3Q8eWco03UAbppL-fZsZHTYFC-&s",
+        "content": "",
+        "provider": "google_lens_brightdata",
+        "position": 64,
+        "lens_identifiers": {
+          "tmdb_ids": [],
+          "imdb_ids": [],
+          "wikidata_ids": [],
+          "google_knowledge_graph_ids": [],
+          "asin_ids": [],
+          "google_play_ids": []
+        },
+        "lens_tab": "exact_matches",
+        "resolved_urls": [],
+        "resolved_url": "",
+        "url_resolution_status": "google_goto_resolution_limit_or_block"
+      },
+      {
+        "title": "'Breathless' review by Jesse Snoddon • Letterboxd",
+        "url": "",
+        "url_candidates": [],
+        "source": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTiHsRvBAjIYRF8GzDJfestW81uTSHnd4QEJ5tutwZynANXB2y2AGtdoTuH&s",
+        "content": "",
+        "provider": "google_lens_brightdata",
+        "position": 65,
+        "lens_identifiers": {
+          "tmdb_ids": [],
+          "imdb_ids": [],
+          "wikidata_ids": [],
+          "google_knowledge_graph_ids": [],
+          "asin_ids": [],
+          "google_play_ids": []
+        },
+        "lens_tab": "exact_matches",
+        "resolved_urls": [],
+        "resolved_url": "",
+        "url_resolution_status": "google_goto_resolution_limit_or_block"
+      },
+      {
+        "title": "French Film Resources Page. - www.worldonlinecinema.com",
+        "url": "",
+        "url_candidates": [],
+        "source": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSKyKEarH1nz47SWiiCxkbTuP_1BT6QC_L7VWSiQHmselNIWwpp-sLffhr0&s",
+        "content": "",
+        "provider": "google_lens_brightdata",
+        "position": 66,
+        "lens_identifiers": {
+          "tmdb_ids": [],
+          "imdb_ids": [],
+          "wikidata_ids": [],
+          "google_knowledge_graph_ids": [],
+          "asin_ids": [],
+          "google_play_ids": []
+        },
+        "lens_tab": "exact_matches",
+        "resolved_urls": [],
+        "resolved_url": "",
+        "url_resolution_status": "google_goto_resolution_limit_or_block"
+      },
+      {
+        "title": "French new wave film Breathless released 1960 - Facebook",
+        "url": "",
+        "url_candidates": [],
+        "source": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTAtDwIPi7cvFbAuh00yoi-9YGFYIy3MfGcsklYybSUPgJixdnOLB5_qks8&s",
+        "content": "",
+        "provider": "google_lens_brightdata",
+        "position": 67,
+        "lens_identifiers": {
+          "tmdb_ids": [],
+          "imdb_ids": [],
+          "wikidata_ids": [],
+          "google_knowledge_graph_ids": [],
+          "asin_ids": [],
+          "google_play_ids": []
+        },
+        "lens_tab": "exact_matches",
+        "resolved_urls": [],
+        "resolved_url": "",
+        "url_resolution_status": "google_goto_resolution_limit_or_block"
+      },
+      {
+        "title": "Breathless – Filmes no Google Play",
+        "url": "https://play.google.com/store/movies/details/Breathless?id=wVHa1-RuE74&hl=pt_PT",
+        "url_candidates": [
+          "https://play.google.com/store/movies/details/Breathless?id=wVHa1-RuE74&hl=pt_PT"
+        ],
+        "source": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS6YdeLlCEsHa844MdVJOZiwRb-JZsgQNz2Vug4Gy4_rfrrCKgmJ4NUhD4G&s",
+        "content": "",
+        "provider": "google_lens_brightdata",
+        "position": 68,
+        "lens_identifiers": {
+          "tmdb_ids": [],
+          "imdb_ids": [],
+          "wikidata_ids": [],
+          "google_knowledge_graph_ids": [],
+          "asin_ids": [],
+          "google_play_ids": [
+            "wVHa1-RuE74"
+          ]
+        },
+        "lens_tab": "exact_matches",
+        "resolved_urls": [
+          "https://play.google.com/store/movies/details/Breathless?id=wVHa1-RuE74&hl=pt_PT"
+        ],
+        "resolved_url": "https://play.google.com/store/movies/details/Breathless?id=wVHa1-RuE74&hl=pt_PT"
+      },
+      {
+        "title": "BREATHLESS - Suns Cinema",
+        "url": "",
+        "url_candidates": [],
+        "source": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSQx3XgYC0Dm6qAEv03dUUYqm7ZyvbtrQ3ndGOl8FcYJQFQpb8c2Y2n0YRX&s",
+        "content": "",
+        "provider": "google_lens_brightdata",
+        "position": 69,
+        "lens_identifiers": {
+          "tmdb_ids": [],
+          "imdb_ids": [],
+          "wikidata_ids": [],
+          "google_knowledge_graph_ids": [],
+          "asin_ids": [],
+          "google_play_ids": []
+        },
+        "lens_tab": "exact_matches",
+        "resolved_urls": [],
+        "resolved_url": "",
+        "url_resolution_status": "google_goto_resolution_limit_or_block"
+      },
+      {
+        "title": "'Breathless' review by Graham Williamson • Letterboxd",
+        "url": "",
+        "url_candidates": [],
+        "source": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTiHsRvBAjIYRF8GzDJfestW81uTSHnd4QEJ5tutwZynANXB2y2AGtdoTuH&s",
+        "content": "",
+        "provider": "google_lens_brightdata",
+        "position": 70,
+        "lens_identifiers": {
+          "tmdb_ids": [],
+          "imdb_ids": [],
+          "wikidata_ids": [],
+          "google_knowledge_graph_ids": [],
+          "asin_ids": [],
+          "google_play_ids": []
+        },
+        "lens_tab": "exact_matches",
+        "resolved_urls": [],
+        "resolved_url": "",
+        "url_resolution_status": "google_goto_resolution_limit_or_block"
+      },
+      {
+        "title": "Luc Godard's 'Breathless' (AKA 'A Bout de Souffle') made a star of ...",
+        "url": "",
+        "url_candidates": [],
+        "source": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT37IJ2Fx-cYwARkU6W5rwK-dMlf6V-qFeXZyqQ3ucrHqvis01l70bPllAt&s",
+        "content": "",
+        "provider": "google_lens_brightdata",
+        "position": 71,
+        "lens_identifiers": {
+          "tmdb_ids": [],
+          "imdb_ids": [],
+          "wikidata_ids": [],
+          "google_knowledge_graph_ids": [],
+          "asin_ids": [],
+          "google_play_ids": []
+        },
+        "lens_tab": "exact_matches",
+        "resolved_urls": [],
+        "resolved_url": "",
+        "url_resolution_status": "google_goto_resolution_limit_or_block"
+      },
+      {
+        "title": "Breathless - Películas en Google Play",
+        "url": "https://play.google.com/store/movies/details/Breathless?id=wVHa1-RuE74&hl=es_PE",
+        "url_candidates": [
+          "https://play.google.com/store/movies/details/Breathless?id=wVHa1-RuE74&hl=es_PE"
+        ],
+        "source": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS6YdeLlCEsHa844MdVJOZiwRb-JZsgQNz2Vug4Gy4_rfrrCKgmJ4NUhD4G&s",
+        "content": "",
+        "provider": "google_lens_brightdata",
+        "position": 72,
+        "lens_identifiers": {
+          "tmdb_ids": [],
+          "imdb_ids": [],
+          "wikidata_ids": [],
+          "google_knowledge_graph_ids": [],
+          "asin_ids": [],
+          "google_play_ids": [
+            "wVHa1-RuE74"
+          ]
+        },
+        "lens_tab": "exact_matches",
+        "resolved_urls": [
+          "https://play.google.com/store/movies/details/Breathless?id=wVHa1-RuE74&hl=es_PE"
+        ],
+        "resolved_url": "https://play.google.com/store/movies/details/Breathless?id=wVHa1-RuE74&hl=es_PE"
+      },
+      {
+        "title": "Grant's 100 - IMDb",
+        "url": "",
+        "url_candidates": [],
+        "source": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTsiwicNFW_JIO8GffnUNJlfEaIle0EAiIQDicrA0xblimAYbRy1pFfCeBY&s",
+        "content": "",
+        "provider": "google_lens_brightdata",
+        "position": 73,
+        "lens_identifiers": {
+          "tmdb_ids": [],
+          "imdb_ids": [],
+          "wikidata_ids": [],
+          "google_knowledge_graph_ids": [],
+          "asin_ids": [],
+          "google_play_ids": []
+        },
+        "lens_tab": "exact_matches",
+        "resolved_urls": [],
+        "resolved_url": "",
+        "url_resolution_status": "google_goto_resolution_limit_or_block"
+      },
+      {
+        "title": "'Breathless' review by SIFF - Letterboxd",
+        "url": "",
+        "url_candidates": [],
+        "source": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTiHsRvBAjIYRF8GzDJfestW81uTSHnd4QEJ5tutwZynANXB2y2AGtdoTuH&s",
+        "content": "",
+        "provider": "google_lens_brightdata",
+        "position": 74,
+        "lens_identifiers": {
+          "tmdb_ids": [],
+          "imdb_ids": [],
+          "wikidata_ids": [],
+          "google_knowledge_graph_ids": [],
+          "asin_ids": [],
+          "google_play_ids": []
+        },
+        "lens_tab": "exact_matches",
+        "resolved_urls": [],
+        "resolved_url": "",
+        "url_resolution_status": "google_goto_resolution_limit_or_block"
+      },
+      {
+        "title": "Breathless 50th Anniversary Special Edition Digitally Restored Dvd",
+        "url": "",
+        "url_candidates": [],
+        "source": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSwFc-kXTYAqhdRpLUc3RDctOeJepyyNVpcpXoCLR8v4hZTEFvQUmp3Z4Pf&s",
+        "content": "",
+        "provider": "google_lens_brightdata",
+        "position": 75,
+        "lens_identifiers": {
+          "tmdb_ids": [],
+          "imdb_ids": [],
+          "wikidata_ids": [],
+          "google_knowledge_graph_ids": [],
+          "asin_ids": [],
+          "google_play_ids": []
+        },
+        "lens_tab": "exact_matches",
+        "resolved_urls": [],
+        "resolved_url": "",
+        "url_resolution_status": "google_goto_resolution_limit_or_block"
+      },
+      {
+        "title": "French-Italian crime-drama* filmed in Kathmandu Valley in 1969 AD",
+        "url": "",
+        "url_candidates": [],
+        "source": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTAtDwIPi7cvFbAuh00yoi-9YGFYIy3MfGcsklYybSUPgJixdnOLB5_qks8&s",
+        "content": "",
+        "provider": "google_lens_brightdata",
+        "position": 76,
+        "lens_identifiers": {
+          "tmdb_ids": [],
+          "imdb_ids": [],
+          "wikidata_ids": [],
+          "google_knowledge_graph_ids": [],
+          "asin_ids": [],
+          "google_play_ids": []
+        },
+        "lens_tab": "exact_matches",
+        "resolved_urls": [],
+        "resolved_url": "",
+        "url_resolution_status": "google_goto_resolution_limit_or_block"
+      },
+      {
+        "title": "Фильмы в Google Play – Breathless",
+        "url": "https://play.google.com/store/movies/details/Breathless?id=wVHa1-RuE74&hl=ru",
+        "url_candidates": [
+          "https://play.google.com/store/movies/details/Breathless?id=wVHa1-RuE74&hl=ru"
+        ],
+        "source": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS6YdeLlCEsHa844MdVJOZiwRb-JZsgQNz2Vug4Gy4_rfrrCKgmJ4NUhD4G&s",
+        "content": "",
+        "provider": "google_lens_brightdata",
+        "position": 77,
+        "lens_identifiers": {
+          "tmdb_ids": [],
+          "imdb_ids": [],
+          "wikidata_ids": [],
+          "google_knowledge_graph_ids": [],
+          "asin_ids": [],
+          "google_play_ids": [
+            "wVHa1-RuE74"
+          ]
+        },
+        "lens_tab": "exact_matches",
+        "resolved_urls": [
+          "https://play.google.com/store/movies/details/Breathless?id=wVHa1-RuE74&hl=ru"
+        ],
+        "resolved_url": "https://play.google.com/store/movies/details/Breathless?id=wVHa1-RuE74&hl=ru"
+      },
+      {
+        "title": "\"Breathless\", poster. (1983). Jesse Lujack (Richard Gere) is a small ...",
+        "url": "",
+        "url_candidates": [],
+        "source": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTAtDwIPi7cvFbAuh00yoi-9YGFYIy3MfGcsklYybSUPgJixdnOLB5_qks8&s",
+        "content": "",
+        "provider": "google_lens_brightdata",
+        "position": 78,
+        "lens_identifiers": {
+          "tmdb_ids": [],
+          "imdb_ids": [],
+          "wikidata_ids": [],
+          "google_knowledge_graph_ids": [],
+          "asin_ids": [],
+          "google_play_ids": []
+        },
+        "lens_tab": "exact_matches",
+        "resolved_urls": [],
+        "resolved_url": "",
+        "url_resolution_status": "google_goto_resolution_limit_or_block"
+      },
+      {
+        "title": "Breathless [DVD] [1960] : Jean-Paul Belmondo, Jean ... - Amazon.ie",
+        "url": "",
+        "url_candidates": [],
+        "source": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSHeK8Ko7ZuAQou4bHgph4OVJWU7-QcEru39966GypBlm2AJXxFeBYhaEAt&s",
+        "content": "",
+        "provider": "google_lens_brightdata",
+        "position": 79,
+        "lens_identifiers": {
+          "tmdb_ids": [],
+          "imdb_ids": [],
+          "wikidata_ids": [],
+          "google_knowledge_graph_ids": [],
+          "asin_ids": [],
+          "google_play_ids": []
+        },
+        "lens_tab": "exact_matches",
+        "resolved_urls": [],
+        "resolved_url": "",
+        "url_resolution_status": "google_goto_resolution_limit_or_block"
+      },
+      {
+        "title": "Breathless - film 2026 - Biletinial",
+        "url": "",
+        "url_candidates": [],
+        "source": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSBmjWcTQ2A4AAdEAIuA2d_z_wuXamKIJbzdiRBHPmgfSxdqduByUHayTwT&s",
+        "content": "",
+        "provider": "google_lens_brightdata",
+        "position": 80,
+        "lens_identifiers": {
+          "tmdb_ids": [],
+          "imdb_ids": [],
+          "wikidata_ids": [],
+          "google_knowledge_graph_ids": [],
+          "asin_ids": [],
+          "google_play_ids": []
+        },
+        "lens_tab": "exact_matches",
+        "resolved_urls": [],
+        "resolved_url": "",
+        "url_resolution_status": "google_goto_resolution_limit_or_block"
+      }
+    ],
+    "results_source": "live",
+    "latest_query": {
+      "status": "ok",
+      "errors": [],
+      "diagnostics": {
+        "status": "ok",
+        "lens_tab": "exact_matches",
+        "lens_tabs_attempted": [
+          "exact_matches"
+        ],
+        "lens_tab_diagnostics": {
+          "exact_matches": {
+            "status": "ok",
+            "http_status": 200,
+            "attempts": 2,
+            "result_count": 80,
+            "raw_result_count": 400,
+            "rate_limit_retries": 0,
+            "rate_limit_wait_seconds": 0,
+            "data_format": "json",
+            "response_modes_attempted": [
+              "parsed_light",
+              "brd_json"
+            ],
+            "response_headers": {
+              "content-type": "application/json",
+              "x-brd-status-code": "200"
+            },
+            "provider_error_code": null,
+            "provider_error_message": null,
+            "provider_error_retries": 0,
+            "provider_retry_country": null,
+            "structured_identifier_counts": {
+              "tmdb_ids": 0,
+              "imdb_ids": 0,
+              "wikidata_ids": 0,
+              "google_knowledge_graph_ids": 0,
+              "asin_ids": 0,
+              "google_play_ids": 6
+            },
+            "raw_result_fields": [
+              "extensions",
+              "global_rank",
+              "image",
+              "image_base64",
+              "image_url",
+              "link",
+              "logo",
+              "rank",
+              "source",
+              "title"
+            ],
+            "raw_result_field_types": {
+              "extensions": "array",
+              "global_rank": "int",
+              "image": "str",
+              "image_base64": "str",
+              "image_url": "str",
+              "link": "str",
+              "logo": "str",
+              "rank": "int",
+              "source": "str",
+              "title": "str"
+            },
+            "raw_link_paths": {
+              "encrypted-tbn0.gstatic.com/images": 140,
+              "lens.google.com/goto": 74,
+              "play.google.com/store/movies/details/Breathless": 5,
+              "play.google.com/store/movies/details": 1
+            },
+            "raw_link_paths_by_field": {
+              "image": {
+                "encrypted-tbn0.gstatic.com/images": 70
+              },
+              "image_url": {
+                "encrypted-tbn0.gstatic.com/images": 70
+              },
+              "link": {
+                "lens.google.com/goto": 74,
+                "play.google.com/store/movies/details/Breathless": 5,
+                "play.google.com/store/movies/details": 1
+              }
+            }
+          }
+        },
+        "data_format": "json",
+        "http_status": 200,
+        "attempts": 2,
+        "result_count": 80,
+        "error": null,
+        "google_goto_candidates": 74,
+        "google_goto_resolved": 1,
+        "google_goto_failed": 2,
+        "google_goto_skipped": 71,
+        "google_goto_direct_urls_kept": 6,
+        "google_goto_http_statuses": {
+          "302": 3
+        },
+        "google_goto_methods": {
+          "GET": 3
+        },
+        "google_goto_error_kinds": {
+          "non_official_destination": 2
+        },
+        "google_goto_error_samples": [],
+        "google_goto_location_paths": {
+          "www.tallengestore.com/products/breathless-a-bout-de-souffle-jean-luc-godard-french-new-wave-cinema-50th-anniversary-poster": 1,
+          "www.amazon.com/clp/B003PHJLQY": 1,
+          "www.themoviedb.org/movie/269-a-bout-de-souffle/reviews": 1
+        },
+        "google_goto_destination_paths": {
+          "www.tallengestore.com/products/breathless-a-bout-de-souffle-jean-luc-godard-french-new-wave-cinema-50th-anniversary-poster": 1,
+          "www.amazon.com/clp/B003PHJLQY": 1,
+          "www.themoviedb.org/movie/269-a-bout-de-souffle/reviews": 1
+        },
+        "google_goto_resolution_limit": 3,
+        "response_modes_attempted": {
+          "exact_matches": [
+            "parsed_light",
+            "brd_json"
+          ]
+        },
+        "response_headers": {
+          "content-type": "application/json",
+          "x-brd-status-code": "200"
+        },
+        "provider_error_code": null,
+        "provider_error_retries": 0,
+        "provider_retry_country": null,
+        "rate_limit_retries": 0,
+        "rate_limit_wait_seconds": 0,
+        "structured_identifier_counts": {
+          "tmdb_ids": 0,
+          "imdb_ids": 0,
+          "wikidata_ids": 0,
+          "google_knowledge_graph_ids": 0,
+          "asin_ids": 0,
+          "google_play_ids": 6
+        },
+        "raw_result_fields": [
+          "extensions",
+          "global_rank",
+          "image",
+          "image_base64",
+          "image_url",
+          "link",
+          "logo",
+          "rank",
+          "source",
+          "title"
+        ],
+        "raw_result_field_types": {
+          "extensions": "array",
+          "global_rank": "int",
+          "image": "str",
+          "image_base64": "str",
+          "image_url": "str",
+          "link": "str",
+          "logo": "str",
+          "rank": "int",
+          "source": "str",
+          "title": "str"
+        },
+        "raw_link_paths": {
+          "encrypted-tbn0.gstatic.com/images": 140,
+          "lens.google.com/goto": 74,
+          "play.google.com/store/movies/details/Breathless": 5,
+          "play.google.com/store/movies/details": 1
+        },
+        "raw_link_paths_by_field": {
+          "image": {
+            "encrypted-tbn0.gstatic.com/images": 70
+          },
+          "image_url": {
+            "encrypted-tbn0.gstatic.com/images": 70
+          },
+          "link": {
+            "lens.google.com/goto": 74,
+            "play.google.com/store/movies/details/Breathless": 5,
+            "play.google.com/store/movies/details": 1
+          }
+        },
+        "exact_matches_result_count": 80,
+        "visual_matches_result_count": 0,
+        "visual_fallback_skipped_reason": "exact_matches_has_official_id",
+        "raw_result_count": 400,
+        "official_tmdb_url_count": 1,
+        "official_tmdb_ids": [
+          269
+        ],
+        "official_imdb_url_count": 0,
+        "official_imdb_ids": [],
+        "lens_wikidata_ids": [],
+        "lens_google_play_ids": [
+          "wVHa1-RuE74"
+        ],
+        "lens_structured_tmdb_ids": [],
+        "lens_structured_imdb_ids": [],
+        "result_url_count": 7,
+        "google_wrapper_count": 0,
+        "google_goto_url_count": 0,
+        "result_url_paths": {
+          "play.google.com/store/movies/details/breathless": 5,
+          "play.google.com/store/movies/details": 1,
+          "www.themoviedb.org/movie/269-a-bout-de-souffle/reviews": 1
+        },
+        "result_hosts": {
+          "play.google.com": 6,
+          "www.themoviedb.org": 1
+        },
+        "lens_tmdb_title_resolution_status": "disabled_id_only_mode",
+        "lens_tmdb_title_query_count": 0,
+        "lens_tmdb_title_hint": null,
+        "lens_tmdb_title_selected_id": null,
+        "title_search_status": "disabled_id_only_mode",
+        "title_search_response_format": "json",
+        "title_search_http_status": null,
+        "title_search_payload_shape": null,
+        "title_search_attempts": 0,
+        "title_search_rate_limit_retries": 0,
+        "title_search_rate_limit_wait_seconds": 0,
+        "title_search_results": 0,
+        "title_search_official_urls": 0,
+        "title_search_query_count": 0,
+        "title_search_query_variants": [],
+        "title_search_hints": [],
+        "title_search_candidate_urls": 0,
+        "title_search_google_redirects": 0,
+        "title_search_unwrapped_redirects": 0,
+        "title_search_candidate_domains": {},
+        "wikipedia_status": "skipped_official_identity_resolved",
+        "wikipedia_query_count": 0,
+        "wikipedia_article_count": 0,
+        "wikipedia_tmdb_query_count": 0,
+        "wikipedia_tmdb_result_count": 0,
+        "wikipedia_tmdb_exact_title_year_matches": 0,
+        "wikidata_status": "skipped_official_identity_resolved",
+        "wikidata_candidates": 0,
+        "afi_catalog_results": 0,
+        "bfi_archive_results": 0
+      }
+    },
+    "evidence": {
+      "strategy": "google_lens_official_id",
+      "tmdb_ids": [
+        269
+      ],
+      "imdb_ids": [],
+      "tmdb_id_lookup": {
+        "status": "resolved",
+        "tmdb_ids": [
+          269
+        ],
+        "direct_tmdb_ids": [
+          269
+        ],
+        "wikidata_tmdb_ids": [],
+        "wikidata_resolution": {
+          "status": "skipped_official_lens_id_present",
+          "wikidata_ids_seen": [],
+          "selected_wikidata_id": null,
+          "tmdb_movie_ids": [],
+          "movie_result_count": 0,
+          "errors": []
+        },
+        "google_play_resolution": {
+          "status": "skipped_official_movie_id_present",
+          "google_play_ids_seen": [
+            "wVHa1-RuE74"
+          ],
+          "selected_google_play_id": null,
+          "wikidata_ids": [],
+          "result_count": 0,
+          "errors": []
+        },
+        "google_play_metadata_resolution": {
+          "provider": "google_play_page_metadata_then_tmdb_details",
+          "status": "not_run",
+          "identity_evidence": false,
+          "automatic_match_allowed": false,
+          "google_play_ids": [
+            "wVHa1-RuE74"
+          ],
+          "page_metadata": [],
+          "tmdb_query_count": 0,
+          "tmdb_search_result_count": 0,
+          "tmdb_total_pages": 0,
+          "candidate_count": 0,
+          "candidate_matches": [],
+          "selected_tmdb_id": null,
+          "errors": []
+        },
+        "google_play_metadata_tmdb_ids": [],
+        "imdb_ids": [],
+        "imdb_find_results": {},
+        "imdb_find_errors": [],
+        "details_resolved": 1,
+        "errors": [],
+        "folder_name_used": false,
+        "image_filename_used": false,
+        "lens_title_tmdb_ids": [],
+        "observed_lens_tmdb_ids": [
+          269
+        ],
+        "observed_lens_imdb_ids": [],
+        "observed_lens_wikidata_ids": [],
+        "google_title_search_tmdb_ids": [],
+        "google_title_search_imdb_ids": []
+      },
+      "id_resolution": {
+        "strategy": "google_lens_typed_identifier_or_entity_url_then_tmdb_find",
+        "tmdb_ids_seen": [
+          269
+        ],
+        "imdb_ids_seen": [],
+        "imdb_to_tmdb_ids": {},
+        "wikidata_ids_seen": [],
+        "google_play_ids_seen": [
+          "wVHa1-RuE74"
+        ],
+        "wikidata_to_tmdb_ids": {},
+        "unresolved_tmdb_ids": [],
+        "folder_name_used": false,
+        "image_filename_used": false,
+        "errors": [],
+        "lens_title_tmdb_ids": [],
+        "observed_lens_tmdb_ids": [
+          269
+        ],
+        "observed_lens_imdb_ids": [],
+        "observed_lens_wikidata_ids": [],
+        "google_play_metadata_tmdb_ids": [],
+        "ignored_secondary_lens_tmdb_ids": [],
+        "ignored_secondary_lens_imdb_ids": [],
+        "google_title_search_tmdb_ids": [],
+        "google_title_search_imdb_ids": [],
+        "ignored_secondary_imdb_errors": [],
+        "ignored_secondary_detail_errors": []
+      },
+      "candidate_identities": [
+        {
+          "tmdb_id": 269,
+          "imdb_id": "tt0053472",
+          "title": "Breathless",
+          "original_title": "À bout de souffle",
+          "year": 1960,
+          "tmdb_data": {
+            "year": 1960,
+            "countries": [
+              "France"
+            ],
+            "directors": [
+              "Jean-Luc Godard"
+            ],
+            "cast": [
+              {
+                "name": "Jean-Paul Belmondo",
+                "character": "Michel Poiccard / László Kovács"
+              },
+              {
+                "name": "Jean Seberg",
+                "character": "Patricia Franchini"
+              },
+              {
+                "name": "Daniel Boulanger",
+                "character": "Police Inspector Vital"
+              },
+              {
+                "name": "Henri-Jacques Huet",
+                "character": "Antonio Berrutti"
+              },
+              {
+                "name": "Roger Hanin",
+                "character": "Carl Zubart"
+              },
+              {
+                "name": "Van Doude",
+                "character": "American Journalist, Patricia's Friend"
+              },
+              {
+                "name": "Claude Mansard",
+                "character": "Claudius Mansard"
+              },
+              {
+                "name": "Liliane Dreyfus",
+                "character": "Liliane / Minouche"
+              }
+            ],
+            "rating": 7.478,
+            "rating_votes": 2122,
+            "poster_count": 22
+          }
+        }
+      ],
+      "wikidata_resolution": {
+        "status": "skipped_official_lens_id_present",
+        "wikidata_ids_seen": [],
+        "selected_wikidata_id": null,
+        "tmdb_movie_ids": [],
+        "movie_result_count": 0,
+        "errors": []
+      },
+      "google_play_resolution": {
+        "status": "skipped_official_movie_id_present",
+        "google_play_ids_seen": [
+          "wVHa1-RuE74"
+        ],
+        "selected_google_play_id": null,
+        "wikidata_ids": [],
+        "result_count": 0,
+        "errors": []
+      },
+      "google_play_metadata_resolution": {
+        "provider": "google_play_page_metadata_then_tmdb_details",
+        "status": "not_run",
+        "identity_evidence": false,
+        "automatic_match_allowed": false,
+        "google_play_ids": [
+          "wVHa1-RuE74"
+        ],
+        "page_metadata": [],
+        "tmdb_query_count": 0,
+        "tmdb_search_result_count": 0,
+        "tmdb_total_pages": 0,
+        "candidate_count": 0,
+        "candidate_matches": [],
+        "selected_tmdb_id": null,
+        "errors": []
+      },
+      "official_title_search": {
+        "source": "disabled_google_search_id_only_mode",
+        "status": "disabled_id_only_mode",
+        "query_count": 0,
+        "query_variants": [],
+        "title_hints": [],
+        "year_hint": null,
+        "response_format": "json",
+        "payload_shape": null,
+        "http_status": null,
+        "attempts": 0,
+        "rate_limit_retries": 0,
+        "rate_limit_wait_seconds": 0,
+        "organic_result_count": 0,
+        "candidate_url_count": 0,
+        "google_redirect_count": 0,
+        "google_redirect_unwrapped_count": 0,
+        "candidate_domains": {},
+        "official_url_count": 0,
+        "catalog_source_count": 0,
+        "afi_catalog_result_count": 0,
+        "bfi_archive_result_count": 0,
+        "error": null,
+        "tmdb_ids": [],
+        "imdb_ids": []
+      },
+      "lens_title_resolution": {
+        "status": "disabled_id_only_mode",
+        "query_count": 0,
+        "title_hint": null,
+        "year_hint": null,
+        "exact_candidate_count": 0,
+        "candidate_tmdb_ids": [],
+        "selected_tmdb_id": null,
+        "details_verified": false,
+        "reason": "Identity is obtained from a movie ID returned by Google Lens, then verified by TMDB"
+      },
+      "identity_consistency": {
+        "status": "not_applied_id_only_mode",
+        "allowed": true,
+        "reason": "Source-folder names are not used to search for or veto a Lens-derived movie ID",
+        "folder_name_used_for_search": false,
+        "folder_name_used_to_select_candidate": false,
+        "folder_name_used_for_conflict_veto": false
+      },
+      "resolved_identity": {
+        "tmdb_id": 269,
+        "imdb_id": "tt0053472",
+        "source": "google_lens_official_tmdb_movie_id",
+        "verification": "TMDB movie details ID equals the first official TMDB movie ID returned by Google Lens",
+        "official_tmdb_ids": [
+          269
+        ],
+        "official_imdb_ids": [],
+        "wikidata_ids": [],
+        "wikidata_tmdb_ids": [],
+        "wikidata_resolution": {
+          "status": "skipped_official_lens_id_present",
+          "wikidata_ids_seen": [],
+          "selected_wikidata_id": null,
+          "tmdb_movie_ids": [],
+          "movie_result_count": 0,
+          "errors": []
+        },
+        "google_play_ids": [
+          "wVHa1-RuE74"
+        ],
+        "google_play_resolution": {
+          "status": "skipped_official_movie_id_present",
+          "google_play_ids_seen": [
+            "wVHa1-RuE74"
+          ],
+          "selected_google_play_id": null,
+          "wikidata_ids": [],
+          "result_count": 0,
+          "errors": []
+        },
+        "google_play_metadata_tmdb_ids": [],
+        "google_play_metadata_resolution": {
+          "provider": "google_play_page_metadata_then_tmdb_details",
+          "status": "not_run",
+          "identity_evidence": false,
+          "automatic_match_allowed": false,
+          "google_play_ids": [
+            "wVHa1-RuE74"
+          ],
+          "page_metadata": [],
+          "tmdb_query_count": 0,
+          "tmdb_search_result_count": 0,
+          "tmdb_total_pages": 0,
+          "candidate_count": 0,
+          "candidate_matches": [],
+          "selected_tmdb_id": null,
+          "errors": []
+        },
+        "lens_title_tmdb_ids": [],
+        "google_title_search_tmdb_ids": [],
+        "google_title_search_imdb_ids": [],
+        "title_disambiguation": null,
+        "folder_name_used": false,
+        "image_filename_used": false,
+        "identity_consistency": {
+          "status": "not_applied_id_only_mode",
+          "allowed": true,
+          "reason": "Source-folder names are not used to search for or veto a Lens-derived movie ID",
+          "folder_name_used_for_search": false,
+          "folder_name_used_to_select_candidate": false,
+          "folder_name_used_for_conflict_veto": false
+        }
+      },
+      "official_catalog_sources": {
+        "status": "no_results",
+        "identity_evidence": false,
+        "automatic_match_allowed": false,
+        "afi_catalog": [],
+        "bfi_national_archive": []
+      },
+      "wikidata": {
+        "status": "skipped_official_identity_resolved",
+        "candidate_count": 0,
+        "identity_evidence": false,
+        "automatic_match_allowed": false
+      },
+      "results_source": "live",
+      "lens_diagnostics": {
+        "status": "ok",
+        "lens_tab": "exact_matches",
+        "lens_tabs_attempted": [
+          "exact_matches"
+        ],
+        "lens_tab_diagnostics": {
+          "exact_matches": {
+            "status": "ok",
+            "http_status": 200,
+            "attempts": 2,
+            "result_count": 80,
+            "raw_result_count": 400,
+            "rate_limit_retries": 0,
+            "rate_limit_wait_seconds": 0,
+            "data_format": "json",
+            "response_modes_attempted": [
+              "parsed_light",
+              "brd_json"
+            ],
+            "response_headers": {
+              "content-type": "application/json",
+              "x-brd-status-code": "200"
+            },
+            "provider_error_code": null,
+            "provider_error_message": null,
+            "provider_error_retries": 0,
+            "provider_retry_country": null,
+            "structured_identifier_counts": {
+              "tmdb_ids": 0,
+              "imdb_ids": 0,
+              "wikidata_ids": 0,
+              "google_knowledge_graph_ids": 0,
+              "asin_ids": 0,
+              "google_play_ids": 6
+            },
+            "raw_result_fields": [
+              "extensions",
+              "global_rank",
+              "image",
+              "image_base64",
+              "image_url",
+              "link",
+              "logo",
+              "rank",
+              "source",
+              "title"
+            ],
+            "raw_result_field_types": {
+              "extensions": "array",
+              "global_rank": "int",
+              "image": "str",
+              "image_base64": "str",
+              "image_url": "str",
+              "link": "str",
+              "logo": "str",
+              "rank": "int",
+              "source": "str",
+              "title": "str"
+            },
+            "raw_link_paths": {
+              "encrypted-tbn0.gstatic.com/images": 140,
+              "lens.google.com/goto": 74,
+              "play.google.com/store/movies/details/Breathless": 5,
+              "play.google.com/store/movies/details": 1
+            },
+            "raw_link_paths_by_field": {
+              "image": {
+                "encrypted-tbn0.gstatic.com/images": 70
+              },
+              "image_url": {
+                "encrypted-tbn0.gstatic.com/images": 70
+              },
+              "link": {
+                "lens.google.com/goto": 74,
+                "play.google.com/store/movies/details/Breathless": 5,
+                "play.google.com/store/movies/details": 1
+              }
+            }
+          }
+        },
+        "data_format": "json",
+        "http_status": 200,
+        "attempts": 2,
+        "result_count": 80,
+        "error": null,
+        "google_goto_candidates": 74,
+        "google_goto_resolved": 1,
+        "google_goto_failed": 2,
+        "google_goto_skipped": 71,
+        "google_goto_direct_urls_kept": 6,
+        "google_goto_http_statuses": {
+          "302": 3
+        },
+        "google_goto_methods": {
+          "GET": 3
+        },
+        "google_goto_error_kinds": {
+          "non_official_destination": 2
+        },
+        "google_goto_error_samples": [],
+        "google_goto_location_paths": {
+          "www.tallengestore.com/products/breathless-a-bout-de-souffle-jean-luc-godard-french-new-wave-cinema-50th-anniversary-poster": 1,
+          "www.amazon.com/clp/B003PHJLQY": 1,
+          "www.themoviedb.org/movie/269-a-bout-de-souffle/reviews": 1
+        },
+        "google_goto_destination_paths": {
+          "www.tallengestore.com/products/breathless-a-bout-de-souffle-jean-luc-godard-french-new-wave-cinema-50th-anniversary-poster": 1,
+          "www.amazon.com/clp/B003PHJLQY": 1,
+          "www.themoviedb.org/movie/269-a-bout-de-souffle/reviews": 1
+        },
+        "google_goto_resolution_limit": 3,
+        "response_modes_attempted": {
+          "exact_matches": [
+            "parsed_light",
+            "brd_json"
+          ]
+        },
+        "response_headers": {
+          "content-type": "application/json",
+          "x-brd-status-code": "200"
+        },
+        "provider_error_code": null,
+        "provider_error_retries": 0,
+        "provider_retry_country": null,
+        "rate_limit_retries": 0,
+        "rate_limit_wait_seconds": 0,
+        "structured_identifier_counts": {
+          "tmdb_ids": 0,
+          "imdb_ids": 0,
+          "wikidata_ids": 0,
+          "google_knowledge_graph_ids": 0,
+          "asin_ids": 0,
+          "google_play_ids": 6
+        },
+        "raw_result_fields": [
+          "extensions",
+          "global_rank",
+          "image",
+          "image_base64",
+          "image_url",
+          "link",
+          "logo",
+          "rank",
+          "source",
+          "title"
+        ],
+        "raw_result_field_types": {
+          "extensions": "array",
+          "global_rank": "int",
+          "image": "str",
+          "image_base64": "str",
+          "image_url": "str",
+          "link": "str",
+          "logo": "str",
+          "rank": "int",
+          "source": "str",
+          "title": "str"
+        },
+        "raw_link_paths": {
+          "encrypted-tbn0.gstatic.com/images": 140,
+          "lens.google.com/goto": 74,
+          "play.google.com/store/movies/details/Breathless": 5,
+          "play.google.com/store/movies/details": 1
+        },
+        "raw_link_paths_by_field": {
+          "image": {
+            "encrypted-tbn0.gstatic.com/images": 70
+          },
+          "image_url": {
+            "encrypted-tbn0.gstatic.com/images": 70
+          },
+          "link": {
+            "lens.google.com/goto": 74,
+            "play.google.com/store/movies/details/Breathless": 5,
+            "play.google.com/store/movies/details": 1
+          }
+        },
+        "exact_matches_result_count": 80,
+        "visual_matches_result_count": 0,
+        "visual_fallback_skipped_reason": "exact_matches_has_official_id",
+        "raw_result_count": 400,
+        "official_tmdb_url_count": 1,
+        "official_tmdb_ids": [
+          269
+        ],
+        "official_imdb_url_count": 0,
+        "official_imdb_ids": [],
+        "lens_wikidata_ids": [],
+        "lens_google_play_ids": [
+          "wVHa1-RuE74"
+        ],
+        "lens_structured_tmdb_ids": [],
+        "lens_structured_imdb_ids": [],
+        "result_url_count": 7,
+        "google_wrapper_count": 0,
+        "google_goto_url_count": 0,
+        "result_url_paths": {
+          "play.google.com/store/movies/details/breathless": 5,
+          "play.google.com/store/movies/details": 1,
+          "www.themoviedb.org/movie/269-a-bout-de-souffle/reviews": 1
+        },
+        "result_hosts": {
+          "play.google.com": 6,
+          "www.themoviedb.org": 1
+        },
+        "lens_tmdb_title_resolution_status": "disabled_id_only_mode",
+        "lens_tmdb_title_query_count": 0,
+        "lens_tmdb_title_hint": null,
+        "lens_tmdb_title_selected_id": null,
+        "title_search_status": "disabled_id_only_mode",
+        "title_search_response_format": "json",
+        "title_search_http_status": null,
+        "title_search_payload_shape": null,
+        "title_search_attempts": 0,
+        "title_search_rate_limit_retries": 0,
+        "title_search_rate_limit_wait_seconds": 0,
+        "title_search_results": 0,
+        "title_search_official_urls": 0,
+        "title_search_query_count": 0,
+        "title_search_query_variants": [],
+        "title_search_hints": [],
+        "title_search_candidate_urls": 0,
+        "title_search_google_redirects": 0,
+        "title_search_unwrapped_redirects": 0,
+        "title_search_candidate_domains": {},
+        "wikipedia_status": "skipped_official_identity_resolved",
+        "wikipedia_query_count": 0,
+        "wikipedia_article_count": 0,
+        "wikipedia_tmdb_query_count": 0,
+        "wikipedia_tmdb_result_count": 0,
+        "wikipedia_tmdb_exact_title_year_matches": 0,
+        "wikidata_status": "skipped_official_identity_resolved",
+        "wikidata_candidates": 0,
+        "afi_catalog_results": 0,
+        "bfi_archive_results": 0
+      },
+      "wikipedia_tmdb_suggestions": {
+        "status": "skipped_official_identity_resolved",
+        "identity_evidence": false,
+        "automatic_match_allowed": false,
+        "exact_title_year_match_count": 0
+      }
+    }
+  },
+  "tmdb": {
+    "tmdb_id": 269,
+    "media_type": "movie",
+    "title": "Breathless",
+    "original_title": "À bout de souffle",
+    "release_date": "1960-03-16",
+    "year": 1960,
+    "original_language": "fr",
+    "origin_country": [
+      "FR"
+    ],
+    "production_countries": [
+      {
+        "iso_3166_1": "FR",
+        "name": "France"
+      }
+    ],
+    "production_companies": [
+      {
+        "id": 10906,
+        "logo_path": null,
+        "name": "Les Films Impéria",
+        "origin_country": "FR"
+      },
+      {
+        "id": 10907,
+        "logo_path": null,
+        "name": "Les Productions Georges de Beauregard",
+        "origin_country": "FR"
+      },
+      {
+        "id": 16670,
+        "logo_path": null,
+        "name": "SNC",
+        "origin_country": "FR"
+      }
+    ],
+    "genres": [
+      {
+        "id": 18,
+        "name": "Drama"
+      },
+      {
+        "id": 80,
+        "name": "Crime"
+      },
+      {
+        "id": 10749,
+        "name": "Romance"
+      }
+    ],
+    "runtime": 90,
+    "status": "Released",
+    "overview": "A small-time thief steals a car and impulsively murders a motorcycle policeman. Wanted by the authorities, he attempts to persuade a girl to run away to Italy with him.",
+    "tagline": "Wild! Violent! Outspoken and Honest!",
+    "homepage": "",
+    "poster_path": "/9Wx0Wdn2EOqeCZU4SP6tlS3LOml.jpg",
+    "poster_url": "https://image.tmdb.org/t/p/w500/9Wx0Wdn2EOqeCZU4SP6tlS3LOml.jpg",
+    "posters": [
+      {
+        "file_path": "/8dq0fHED6eq4mG3wVnMP8oXXbEH.jpg",
+        "url": "https://image.tmdb.org/t/p/w500/8dq0fHED6eq4mG3wVnMP8oXXbEH.jpg",
+        "original_url": "https://image.tmdb.org/t/p/original/8dq0fHED6eq4mG3wVnMP8oXXbEH.jpg",
+        "language": "en",
+        "width": 2000,
+        "height": 3000,
+        "vote_average": 8.034,
+        "vote_count": 10
+      },
+      {
+        "file_path": "/tWgb5EhwMSfe5gsbg7KMTMHePar.jpg",
+        "url": "https://image.tmdb.org/t/p/w500/tWgb5EhwMSfe5gsbg7KMTMHePar.jpg",
+        "original_url": "https://image.tmdb.org/t/p/original/tWgb5EhwMSfe5gsbg7KMTMHePar.jpg",
+        "language": "en",
+        "width": 939,
+        "height": 1409,
+        "vote_average": 4.722,
+        "vote_count": 18
+      },
+      {
+        "file_path": "/aUHYKV24oHKkBU59Den4tkSN7mW.jpg",
+        "url": "https://image.tmdb.org/t/p/w500/aUHYKV24oHKkBU59Den4tkSN7mW.jpg",
+        "original_url": "https://image.tmdb.org/t/p/original/aUHYKV24oHKkBU59Den4tkSN7mW.jpg",
+        "language": "en",
+        "width": 1700,
+        "height": 2550,
+        "vote_average": 4.68,
+        "vote_count": 25
+      },
+      {
+        "file_path": "/aUaTg7Rz0LeNV3EsiMXTxcOCb19.jpg",
+        "url": "https://image.tmdb.org/t/p/w500/aUaTg7Rz0LeNV3EsiMXTxcOCb19.jpg",
+        "original_url": "https://image.tmdb.org/t/p/original/aUaTg7Rz0LeNV3EsiMXTxcOCb19.jpg",
+        "language": "en",
+        "width": 2000,
+        "height": 3000,
+        "vote_average": 4.3,
+        "vote_count": 15
+      },
+      {
+        "file_path": "/9Wx0Wdn2EOqeCZU4SP6tlS3LOml.jpg",
+        "url": "https://image.tmdb.org/t/p/w500/9Wx0Wdn2EOqeCZU4SP6tlS3LOml.jpg",
+        "original_url": "https://image.tmdb.org/t/p/original/9Wx0Wdn2EOqeCZU4SP6tlS3LOml.jpg",
+        "language": "en",
+        "width": 647,
+        "height": 971,
+        "vote_average": 3.424,
+        "vote_count": 26
+      },
+      {
+        "file_path": "/uQqVztmK5PgWkuVry9UECGfqyHC.jpg",
+        "url": "https://image.tmdb.org/t/p/w500/uQqVztmK5PgWkuVry9UECGfqyHC.jpg",
+        "original_url": "https://image.tmdb.org/t/p/original/uQqVztmK5PgWkuVry9UECGfqyHC.jpg",
+        "language": "en",
+        "width": 2000,
+        "height": 3000,
+        "vote_average": 3.334,
+        "vote_count": 1
+      },
+      {
+        "file_path": "/8bPFB67vhuz1x1tnJdfqzuxeHF1.jpg",
+        "url": "https://image.tmdb.org/t/p/w500/8bPFB67vhuz1x1tnJdfqzuxeHF1.jpg",
+        "original_url": "https://image.tmdb.org/t/p/original/8bPFB67vhuz1x1tnJdfqzuxeHF1.jpg",
+        "language": null,
+        "width": 2000,
+        "height": 3000,
+        "vote_average": 3.334,
+        "vote_count": 1
+      },
+      {
+        "file_path": "/Akp8uqBdEp3hA9f1rfz2aGEnJ90.jpg",
+        "url": "https://image.tmdb.org/t/p/w500/Akp8uqBdEp3hA9f1rfz2aGEnJ90.jpg",
+        "original_url": "https://image.tmdb.org/t/p/original/Akp8uqBdEp3hA9f1rfz2aGEnJ90.jpg",
+        "language": "en",
+        "width": 2000,
+        "height": 3000,
+        "vote_average": 1.75,
+        "vote_count": 5
+      },
+      {
+        "file_path": "/1Mupa0BhX7sYPIvTkC2rg34K2bC.jpg",
+        "url": "https://image.tmdb.org/t/p/w500/1Mupa0BhX7sYPIvTkC2rg34K2bC.jpg",
+        "original_url": "https://image.tmdb.org/t/p/original/1Mupa0BhX7sYPIvTkC2rg34K2bC.jpg",
+        "language": null,
+        "width": 2000,
+        "height": 3000,
+        "vote_average": 1.75,
+        "vote_count": 2
+      },
+      {
+        "file_path": "/rU3IbvhwbqNgMyHRNIo9OkeeAn6.jpg",
+        "url": "https://image.tmdb.org/t/p/w500/rU3IbvhwbqNgMyHRNIo9OkeeAn6.jpg",
+        "original_url": "https://image.tmdb.org/t/p/original/rU3IbvhwbqNgMyHRNIo9OkeeAn6.jpg",
+        "language": "en",
+        "width": 1000,
+        "height": 1500,
+        "vote_average": 1.562,
+        "vote_count": 8
+      },
+      {
+        "file_path": "/faYp0pY0zAHy9GK56nkH8rI2Yol.jpg",
+        "url": "https://image.tmdb.org/t/p/w500/faYp0pY0zAHy9GK56nkH8rI2Yol.jpg",
+        "original_url": "https://image.tmdb.org/t/p/original/faYp0pY0zAHy9GK56nkH8rI2Yol.jpg",
+        "language": "en",
+        "width": 1000,
+        "height": 1500,
+        "vote_average": 1.434,
+        "vote_count": 5
+      },
+      {
+        "file_path": "/503iZl1zvDOy9pK5rVYpIZb5sMj.jpg",
+        "url": "https://image.tmdb.org/t/p/w500/503iZl1zvDOy9pK5rVYpIZb5sMj.jpg",
+        "original_url": "https://image.tmdb.org/t/p/original/503iZl1zvDOy9pK5rVYpIZb5sMj.jpg",
+        "language": "en",
+        "width": 1700,
+        "height": 2550,
+        "vote_average": 1.222,
+        "vote_count": 3
+      },
+      {
+        "file_path": "/xPhyy6SRv3T8ccno8fcMA41MfCa.jpg",
+        "url": "https://image.tmdb.org/t/p/w500/xPhyy6SRv3T8ccno8fcMA41MfCa.jpg",
+        "original_url": "https://image.tmdb.org/t/p/original/xPhyy6SRv3T8ccno8fcMA41MfCa.jpg",
+        "language": "en",
+        "width": 850,
+        "height": 1275,
+        "vote_average": 1.222,
+        "vote_count": 3
+      },
+      {
+        "file_path": "/811EXWRj12Uu1zpNfNHnr8SxcOD.jpg",
+        "url": "https://image.tmdb.org/t/p/w500/811EXWRj12Uu1zpNfNHnr8SxcOD.jpg",
+        "original_url": "https://image.tmdb.org/t/p/original/811EXWRj12Uu1zpNfNHnr8SxcOD.jpg",
+        "language": "en",
+        "width": 1067,
+        "height": 1601,
+        "vote_average": 0.958,
+        "vote_count": 4
+      },
+      {
+        "file_path": "/hrtmpGNKRaDm8loHmvyvRbyyIGe.jpg",
+        "url": "https://image.tmdb.org/t/p/w500/hrtmpGNKRaDm8loHmvyvRbyyIGe.jpg",
+        "original_url": "https://image.tmdb.org/t/p/original/hrtmpGNKRaDm8loHmvyvRbyyIGe.jpg",
+        "language": "en",
+        "width": 640,
+        "height": 957,
+        "vote_average": 0.958,
+        "vote_count": 4
+      },
+      {
+        "file_path": "/nDXwmVkqp5M9z1WcRVHPP4YEmk0.jpg",
+        "url": "https://image.tmdb.org/t/p/w500/nDXwmVkqp5M9z1WcRVHPP4YEmk0.jpg",
+        "original_url": "https://image.tmdb.org/t/p/original/nDXwmVkqp5M9z1WcRVHPP4YEmk0.jpg",
+        "language": "en",
+        "width": 500,
+        "height": 750,
+        "vote_average": 0.166,
+        "vote_count": 2
+      },
+      {
+        "file_path": "/n5Ly6FRUwIyBnrQN8QWp8Qi86x.jpg",
+        "url": "https://image.tmdb.org/t/p/w500/n5Ly6FRUwIyBnrQN8QWp8Qi86x.jpg",
+        "original_url": "https://image.tmdb.org/t/p/original/n5Ly6FRUwIyBnrQN8QWp8Qi86x.jpg",
+        "language": "en",
+        "width": 1650,
+        "height": 2475,
+        "vote_average": 0.166,
+        "vote_count": 1
+      },
+      {
+        "file_path": "/wCzQYgGyJUdKZzJw1lQOjw09pu5.jpg",
+        "url": "https://image.tmdb.org/t/p/w500/wCzQYgGyJUdKZzJw1lQOjw09pu5.jpg",
+        "original_url": "https://image.tmdb.org/t/p/original/wCzQYgGyJUdKZzJw1lQOjw09pu5.jpg",
+        "language": "en",
+        "width": 1333,
+        "height": 2000,
+        "vote_average": 0.166,
+        "vote_count": 1
+      },
+      {
+        "file_path": "/4E2x1iaqIiKPqwM9ioJWRD2ScJZ.jpg",
+        "url": "https://image.tmdb.org/t/p/w500/4E2x1iaqIiKPqwM9ioJWRD2ScJZ.jpg",
+        "original_url": "https://image.tmdb.org/t/p/original/4E2x1iaqIiKPqwM9ioJWRD2ScJZ.jpg",
+        "language": "en",
+        "width": 1000,
+        "height": 1500,
+        "vote_average": 0.166,
+        "vote_count": 1
+      },
+      {
+        "file_path": "/fljjGtLUdecwEsandArHiuDonpW.jpg",
+        "url": "https://image.tmdb.org/t/p/w500/fljjGtLUdecwEsandArHiuDonpW.jpg",
+        "original_url": "https://image.tmdb.org/t/p/original/fljjGtLUdecwEsandArHiuDonpW.jpg",
+        "language": "en",
+        "width": 647,
+        "height": 971,
+        "vote_average": 0.166,
+        "vote_count": 1
+      },
+      {
+        "file_path": "/15WgPiJ4rS2qIfIf4TsXVuEPSMW.jpg",
+        "url": "https://image.tmdb.org/t/p/w500/15WgPiJ4rS2qIfIf4TsXVuEPSMW.jpg",
+        "original_url": "https://image.tmdb.org/t/p/original/15WgPiJ4rS2qIfIf4TsXVuEPSMW.jpg",
+        "language": "en",
+        "width": 1706,
+        "height": 2560,
+        "vote_average": 0.0,
+        "vote_count": 0
+      },
+      {
+        "file_path": "/ffUpn644I0OCoJUNP6GwphzTpsS.jpg",
+        "url": "https://image.tmdb.org/t/p/w500/ffUpn644I0OCoJUNP6GwphzTpsS.jpg",
+        "original_url": "https://image.tmdb.org/t/p/original/ffUpn644I0OCoJUNP6GwphzTpsS.jpg",
+        "language": "en",
+        "width": 639,
+        "height": 959,
+        "vote_average": 0.0,
+        "vote_count": 0
+      }
+    ],
+    "backdrop_path": "/4WGuyWf1f94CsEeVIIqDKGw5rmO.jpg",
+    "backdrop_url": "https://image.tmdb.org/t/p/w780/4WGuyWf1f94CsEeVIIqDKGw5rmO.jpg",
+    "popularity": 4.3663,
+    "vote_average": 7.478,
+    "vote_count": 2122,
+    "collection": null,
+    "external_ids": {
+      "imdb_id": "tt0053472",
+      "wikidata_id": "Q86427",
+      "facebook_id": null,
+      "instagram_id": null,
+      "twitter_id": null
+    },
+    "alternative_titles": [
+      {
+        "title": "Sin aliento",
+        "country": "AR",
+        "type": ""
+      },
+      {
+        "title": "Katte ni shiyagare",
+        "country": "JP",
+        "type": ""
+      },
+      {
+        "title": "El último aliento",
+        "country": "MX",
+        "type": "alternative title"
+      },
+      {
+        "title": "¡En las últimas!",
+        "country": "MX",
+        "type": "alternative title"
+      },
+      {
+        "title": "Horas candentes",
+        "country": "PE",
+        "type": ""
+      },
+      {
+        "title": "O Acossado",
+        "country": "PT",
+        "type": ""
+      },
+      {
+        "title": "Till sista andedraget",
+        "country": "SE",
+        "type": ""
+      },
+      {
+        "title": "斷了氣",
+        "country": "HK",
+        "type": "Mandarin Title (Festival Title)"
+      },
+      {
+        "title": "Al final de l'escapada",
+        "country": "ES",
+        "type": "Catalan Title (Subtitle)"
+      },
+      {
+        "title": "На останньому подиху",
+        "country": "UA",
+        "type": "New Title"
+      },
+      {
+        "title": "By a Tether",
+        "country": "GB",
+        "type": "Informal Title"
+      },
+      {
+        "title": "Til siste åndedrag",
+        "country": "NO",
+        "type": ""
+      },
+      {
+        "title": "Al final de la escapada",
+        "country": "ES",
+        "type": "Castilian title"
+      },
+      {
+        "title": "Acossado",
+        "country": "BR",
+        "type": ""
+      },
+      {
+        "title": "네 멋대로 해라",
+        "country": "KR",
+        "type": ""
+      },
+      {
+        "title": "نفس بریده",
+        "country": "IR",
+        "type": ""
+      },
+      {
+        "title": "Viimsel hingetõmbel",
+        "country": "EE",
+        "type": ""
+      },
+      {
+        "title": "Breathless",
+        "country": "US",
+        "type": ""
+      },
+      {
+        "title": "Out of Breath",
+        "country": "US",
+        "type": "literal English title"
+      },
+      {
+        "title": "Liefde zonder uitzicht",
+        "country": "NL",
+        "type": ""
+      },
+      {
+        "title": "На апошнім дыханні",
+        "country": "BY",
+        "type": ""
+      },
+      {
+        "title": "Без здив",
+        "country": "MK",
+        "type": ""
+      },
+      {
+        "title": "На последнем дыхании",
+        "country": "RU",
+        "type": ""
+      },
+      {
+        "title": "До последњег даха",
+        "country": "RS",
+        "type": ""
+      },
+      {
+        "title": "Юлашки хут сывласа",
+        "country": "RU",
+        "type": "Chuvash title"
+      },
+      {
+        "title": "До последен дъх",
+        "country": "BG",
+        "type": ""
+      },
+      {
+        "title": "Με κομμένη την ανάσα",
+        "country": "GR",
+        "type": ""
+      },
+      {
+        "title": "Hingetu",
+        "country": "EE",
+        "type": ""
+      },
+      {
+        "title": "Außer Atem",
+        "country": "DE",
+        "type": "current and West Germany title"
+      },
+      {
+        "title": "O final da escapada",
+        "country": "ES",
+        "type": "Galician title"
+      },
+      {
+        "title": "Do posljednjeg daha",
+        "country": "HR",
+        "type": ""
+      },
+      {
+        "title": "Fino all'ultimo respiro",
+        "country": "IT",
+        "type": ""
+      },
+      {
+        "title": "Viimeiseen hengenvetoon",
+        "country": "FI",
+        "type": ""
+      },
+      {
+        "title": "Serseri Aşıklar",
+        "country": "TR",
+        "type": ""
+      },
+      {
+        "title": "Kifulladásig",
+        "country": "HU",
+        "type": ""
+      },
+      {
+        "title": "U konce s dechem",
+        "country": "CZ",
+        "type": ""
+      },
+      {
+        "title": "Do utraty tchu",
+        "country": "PL",
+        "type": ""
+      },
+      {
+        "title": "منقطع الأنفاس",
+        "country": "SA",
+        "type": "Arabic title"
+      },
+      {
+        "title": "עד כלות הנשימה",
+        "country": "IL",
+        "type": "Hebrew title"
+      },
+      {
+        "title": "勝手にしやがれ",
+        "country": "JP",
+        "type": ""
+      },
+      {
+        "title": "ബ്രെത്ത്‌ലെസ്",
+        "country": "IN",
+        "type": "Malayalam title"
+      },
+      {
+        "title": "আ বু দ্য সুফ্‌ল",
+        "country": "BD",
+        "type": ""
+      },
+      {
+        "title": "Ar pēdējo elpas vilcienu",
+        "country": "LV",
+        "type": "festival title"
+      }
+    ],
+    "certifications_by_country": {
+      "AU": [
+        {
+          "certification": "",
+          "release_date": "2025-12-22T00:00:00.000Z",
+          "type": 4
+        }
+      ],
+      "BR": [
+        {
+          "certification": "",
+          "release_date": "2024-06-27T00:00:00.000Z",
+          "type": 2
+        },
+        {
+          "certification": "14",
+          "release_date": "1961-03-07T00:00:00.000Z",
+          "type": 3
+        }
+      ],
+      "CA": [
+        {
+          "certification": "",
+          "release_date": "2025-12-22T00:00:00.000Z",
+          "type": 4
+        }
+      ],
+      "CZ": [
+        {
+          "certification": "15+",
+          "release_date": "2006-01-12T00:00:00.000Z",
+          "type": 4
+        }
+      ],
+      "DE": [
+        {
+          "certification": "16",
+          "release_date": "1960-07-05T00:00:00.000Z",
+          "type": 3
+        },
+        {
+          "certification": "16",
+          "release_date": "2001-07-05T00:00:00.000Z",
+          "type": 3
+        }
+      ],
+      "DK": [
+        {
+          "certification": "7",
+          "release_date": "1960-10-17T00:00:00.000Z",
+          "type": 3
+        },
+        {
+          "certification": "7",
+          "release_date": "1966-04-11T00:00:00.000Z",
+          "type": 3
+        }
+      ],
+      "EE": [
+        {
+          "certification": "",
+          "release_date": "2025-08-07T00:00:00.000Z",
+          "type": 1
+        }
+      ],
+      "ES": [
+        {
+          "certification": "",
+          "release_date": "1966-04-10T00:00:00.000Z",
+          "type": 3
+        }
+      ],
+      "FI": [
+        {
+          "certification": "K-16",
+          "release_date": "1964-09-11T00:00:00.000Z",
+          "type": 3
+        },
+        {
+          "certification": "K-12",
+          "release_date": "1996-07-12T00:00:00.000Z",
+          "type": 3
+        }
+      ],
+      "FR": [
+        {
+          "certification": "TP",
+          "release_date": "1960-05-09T00:00:00.000Z",
+          "type": 1
+        },
+        {
+          "certification": "TP",
+          "release_date": "2020-10-11T00:00:00.000Z",
+          "type": 1
+        },
+        {
+          "certification": "TP",
+          "release_date": "1960-03-16T00:00:00.000Z",
+          "type": 3
+        },
+        {
+          "certification": "TP",
+          "release_date": "2021-05-19T00:00:00.000Z",
+          "type": 3
+        },
+        {
+          "certification": "TP",
+          "release_date": "2010-06-23T00:00:00.000Z",
+          "type": 3
+        },
+        {
+          "certification": "TP",
+          "release_date": "2020-09-01T00:00:00.000Z",
+          "type": 4
+        },
+        {
+          "certification": "",
+          "release_date": "1977-01-17T00:00:00.000Z",
+          "type": 6
+        }
+      ],
+      "GB": [
+        {
+          "certification": "PG",
+          "release_date": "2010-06-25T00:00:00.000Z",
+          "type": 2
+        },
+        {
+          "certification": "12A",
+          "release_date": "1961-07-08T00:00:00.000Z",
+          "type": 3
+        },
+        {
+          "certification": "PG",
+          "release_date": "1993-05-13T00:00:00.000Z",
+          "type": 5
+        }
+      ],
+      "ID": [
+        {
+          "certification": "",
+          "release_date": "2025-11-22T00:00:00.000Z",
+          "type": 1
+        }
+      ],
+      "IT": [
+        {
+          "certification": "",
+          "release_date": "2021-10-02T00:00:00.000Z",
+          "type": 1
+        },
+        {
+          "certification": "",
+          "release_date": "1960-09-30T00:00:00.000Z",
+          "type": 3
+        }
+      ],
+      "JP": [
+        {
+          "certification": "",
+          "release_date": "2012-10-07T00:00:00.000Z",
+          "type": 1
+        },
+        {
+          "certification": "",
+          "release_date": "2017-03-10T00:00:00.000Z",
+          "type": 1
+        },
+        {
+          "certification": "G",
+          "release_date": "1960-03-26T00:00:00.000Z",
+          "type": 3
+        },
+        {
+          "certification": "",
+          "release_date": "1978-07-22T00:00:00.000Z",
+          "type": 3
+        }
+      ],
+      "KR": [
+        {
+          "certification": "12",
+          "release_date": "2026-01-14T00:00:00.000Z",
+          "type": 3
+        }
+      ],
+      "MX": [
+        {
+          "certification": "",
+          "release_date": "1961-05-03T00:00:00.000Z",
+          "type": 3
+        }
+      ],
+      "NL": [
+        {
+          "certification": "6",
+          "release_date": "1960-05-13T00:00:00.000Z",
+          "type": 3
+        },
+        {
+          "certification": "6",
+          "release_date": "2025-12-11T00:00:00.000Z",
+          "type": 3
+        },
+        {
+          "certification": "6",
+          "release_date": "2006-01-01T00:00:00.000Z",
+          "type": 5
+        },
+        {
+          "certification": "6",
+          "release_date": "2007-12-08T00:00:00.000Z",
+          "type": 6
+        }
+      ],
+      "NZ": [
+        {
+          "certification": "",
+          "release_date": "2025-12-22T00:00:00.000Z",
+          "type": 4
+        }
+      ],
+      "PL": [
+        {
+          "certification": "12",
+          "release_date": "2015-11-27T00:00:00.000Z",
+          "type": 4
+        }
+      ],
+      "PT": [
+        {
+          "certification": "",
+          "release_date": "1970-04-23T00:00:00.000Z",
+          "type": 3
+        },
+        {
+          "certification": "M/12",
+          "release_date": "2018-12-06T00:00:00.000Z",
+          "type": 3
+        },
+        {
+          "certification": "",
+          "release_date": "2022-05-22T00:00:00.000Z",
+          "type": 6
+        }
+      ],
+      "RU": [
+        {
+          "certification": "16+",
+          "release_date": "2021-08-05T00:00:00.000Z",
+          "type": 3
+        },
+        {
+          "certification": "16+",
+          "release_date": "2026-08-06T00:00:00.000Z",
+          "type": 3
+        }
+      ],
+      "SE": [
+        {
+          "certification": "15",
+          "release_date": "1961-01-23T00:00:00.000Z",
+          "type": 3
+        }
+      ],
+      "TR": [
+        {
+          "certification": "",
+          "release_date": "2022-10-21T00:00:00.000Z",
+          "type": 1
+        }
+      ],
+      "US": [
+        {
+          "certification": "",
+          "release_date": "2010-09-25T00:00:00.000Z",
+          "type": 1
+        },
+        {
+          "certification": "",
+          "release_date": "2010-04-23T00:00:00.000Z",
+          "type": 1
+        },
+        {
+          "certification": "NR",
+          "release_date": "2010-05-28T00:00:00.000Z",
+          "type": 2
+        },
+        {
+          "certification": "NR",
+          "release_date": "2006-01-30T00:00:00.000Z",
+          "type": 2
+        },
+        {
+          "certification": "NR",
+          "release_date": "1961-02-07T00:00:00.000Z",
+          "type": 3
+        },
+        {
+          "certification": "NR",
+          "release_date": "2000-04-21T00:00:00.000Z",
+          "type": 3
+        },
+        {
+          "certification": "",
+          "release_date": "2025-12-22T00:00:00.000Z",
+          "type": 4
+        }
+      ],
+      "UY": [
+        {
+          "certification": "",
+          "release_date": "1961-03-22T00:00:00.000Z",
+          "type": 3
+        }
+      ]
+    },
+    "cast": [
+      {
+        "id": 3829,
+        "name": "Jean-Paul Belmondo",
+        "character": "Michel Poiccard / László Kovács",
+        "order": 0
+      },
+      {
+        "id": 3830,
+        "name": "Jean Seberg",
+        "character": "Patricia Franchini",
+        "order": 1
+      },
+      {
+        "id": 3573,
+        "name": "Daniel Boulanger",
+        "character": "Police Inspector Vital",
+        "order": 2
+      },
+      {
+        "id": 3832,
+        "name": "Henri-Jacques Huet",
+        "character": "Antonio Berrutti",
+        "order": 3
+      },
+      {
+        "id": 3836,
+        "name": "Roger Hanin",
+        "character": "Carl Zubart",
+        "order": 4
+      },
+      {
+        "id": 3833,
+        "name": "Van Doude",
+        "character": "American Journalist, Patricia's Friend",
+        "order": 5
+      },
+      {
+        "id": 3834,
+        "name": "Claude Mansard",
+        "character": "Claudius Mansard",
+        "order": 6
+      },
+      {
+        "id": 331806,
+        "name": "Liliane Dreyfus",
+        "character": "Liliane / Minouche",
+        "order": 7
+      },
+      {
+        "id": 11202,
+        "name": "Michel Fabre",
+        "character": "Police Inspector #2",
+        "order": 8
+      },
+      {
+        "id": 3831,
+        "name": "Jean-Pierre Melville",
+        "character": "Parvulesco the Writer",
+        "order": 9
+      },
+      {
+        "id": 3776,
+        "name": "Jean-Luc Godard",
+        "character": "The Snitch",
+        "order": 10
+      },
+      {
+        "id": 3835,
+        "name": "Richard Balducci",
+        "character": "Tolmatchoff",
+        "order": 11
+      },
+      {
+        "id": 18199,
+        "name": "André S. Labarthe",
+        "character": "Journalist at Orly",
+        "order": 12
+      },
+      {
+        "id": 1117359,
+        "name": "François Moreuil",
+        "character": "Journalist at Orly",
+        "order": 13
+      },
+      {
+        "id": 1361844,
+        "name": "Jacques Lourcelles",
+        "character": "",
+        "order": 14
+      },
+      {
+        "id": 1513483,
+        "name": "Liliane Robin",
+        "character": "Minouche",
+        "order": 15
+      },
+      {
+        "id": 2356,
+        "name": "Gérard Brach",
+        "character": "Photographer (uncredited)",
+        "order": 16
+      },
+      {
+        "id": 34613,
+        "name": "Philippe de Broca",
+        "character": "A Journalist (uncredited)",
+        "order": 17
+      },
+      {
+        "id": 38078,
+        "name": "José Bénazéraf",
+        "character": "Man in a White Car (uncredited)",
+        "order": 18
+      },
+      {
+        "id": 1513484,
+        "name": "Jean Domarchi",
+        "character": "A Drunk (uncredited)",
+        "order": 19
+      },
+      {
+        "id": 260837,
+        "name": "Jean Douchet",
+        "character": "A Journalist (uncredited)",
+        "order": 20
+      },
+      {
+        "id": 87071,
+        "name": "Raymond Huntley",
+        "character": "A Journalist (uncredited)",
+        "order": 21
+      },
+      {
+        "id": 579831,
+        "name": "Louiguy",
+        "character": "(uncredited)",
+        "order": 22
+      },
+      {
+        "id": 1513485,
+        "name": "Michel Mourlet",
+        "character": "Audience in the Movie Theater (uncredited)",
+        "order": 23
+      },
+      {
+        "id": 1513486,
+        "name": "Guido Orlando",
+        "character": "(uncredited)",
+        "order": 24
+      },
+      {
+        "id": 1513487,
+        "name": "Madame Paul",
+        "character": "(uncredited)",
+        "order": 25
+      },
+      {
+        "id": 18558,
+        "name": "Jean-Louis Richard",
+        "character": "A Journalist (uncredited)",
+        "order": 26
+      },
+      {
+        "id": 1513489,
+        "name": "Jacques Serguine",
+        "character": "(uncredited)",
+        "order": 27
+      },
+      {
+        "id": 1513490,
+        "name": "Jacques Siclier",
+        "character": "(uncredited)",
+        "order": 28
+      },
+      {
+        "id": 1513491,
+        "name": "Virginie Ullmann",
+        "character": "(uncredited)",
+        "order": 29
+      },
+      {
+        "id": 1513492,
+        "name": "Emile Villion",
+        "character": "(uncredited)",
+        "order": 30
+      }
+    ],
+    "directors": [
+      {
+        "id": 3776,
+        "name": "Jean-Luc Godard",
+        "job": "Director",
+        "department": "Directing"
+      }
+    ],
+    "writers": [
+      {
+        "id": 3776,
+        "name": "Jean-Luc Godard",
+        "job": "Screenplay",
+        "department": "Writing"
+      },
+      {
+        "id": 1650,
+        "name": "François Truffaut",
+        "job": "Story",
+        "department": "Writing"
+      },
+      {
+        "id": 19069,
+        "name": "Claude Chabrol",
+        "job": "Story",
+        "department": "Writing"
+      }
+    ],
+    "keywords": [
+      {
+        "id": 922,
+        "name": "hotel room"
+      },
+      {
+        "id": 3737,
+        "name": "dying and death"
+      },
+      {
+        "id": 918,
+        "name": "newspaper"
+      },
+      {
+        "id": 736,
+        "name": "journalist"
+      },
+      {
+        "id": 6054,
+        "name": "friendship"
+      },
+      {
+        "id": 90,
+        "name": "paris, france"
+      },
+      {
+        "id": 1721,
+        "name": "fight"
+      },
+      {
+        "id": 697,
+        "name": "loss of loved one"
+      },
+      {
+        "id": 1419,
+        "name": "gun"
+      },
+      {
+        "id": 915,
+        "name": "car thief"
+      },
+      {
+        "id": 916,
+        "name": "marseille, france"
+      },
+      {
+        "id": 917,
+        "name": "journalism"
+      },
+      {
+        "id": 919,
+        "name": "smoking"
+      },
+      {
+        "id": 10562,
+        "name": "on the run"
+      },
+      {
+        "id": 12999,
+        "name": "black and white"
+      },
+      {
+        "id": 33672,
+        "name": "financial transactions"
+      },
+      {
+        "id": 34094,
+        "name": "extramarital affair"
+      },
+      {
+        "id": 155845,
+        "name": "french noir"
+      },
+      {
+        "id": 190531,
+        "name": "speculative"
+      },
+      {
+        "id": 194998,
+        "name": "curious"
+      },
+      {
+        "id": 239841,
+        "name": "runaway couple"
+      },
+      {
+        "id": 320537,
+        "name": "fugitive lovers"
+      },
+      {
+        "id": 325850,
+        "name": "skeptical"
+      }
+    ],
+    "worldwide_title": "Breathless",
+    "worldwide_title_selection": {
+      "title": "Breathless",
+      "source": "tmdb_movie_details"
+    }
+  },
+  "tmdb_id": 269,
+  "imdb_id": "tt0053472",
+  "identity": {
+    "tmdb_id": 269,
+    "imdb_id": "tt0053472",
+    "source": "google_lens_official_tmdb_movie_id",
+    "verification": "lens_tmdb_movie_id_lookup",
+    "folder_name_used": false
+  },
+  "correction": {
+    "canonical_folder_name": "Breathless (1960)",
+    "canonical_json_name": "Breathless (1960)",
+    "worldwide_title": "Breathless",
+    "title_selection": {
+      "title": "Breathless",
+      "source": "tmdb_movie_details"
+    },
+    "json_rename_required": true,
+    "rename_required": false,
+    "source_folder_unchanged": true
+  },
+  "status": "ready",
+  "output_path": "جاهز/Breathless (À Bout de Souffle) (1960)/Breathless (1960).json"
+}
